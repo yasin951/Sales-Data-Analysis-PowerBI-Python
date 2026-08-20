@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer Name,Region,City,Product,Category,Sub-Category,Quantity,Discount,Sales,Profit
+ORD-00001,2025-09-15,Customer 088,West,San Francisco,Printer,Technology,Machines,9,0.2,2160.0,273.89
+ORD-00002,2025-05-30,Customer 099,South,Nashville,Office Chair,Furniture,Chairs,6,0.0,1500.0,409.24
+ORD-00003,2024-12-15,Customer 058,East,Philadelphia,File Cabinet,Furniture,Storage,4,0.1,648.0,97.95
+ORD-00004,2025-03-21,Customer 157,West,San Francisco,Desk Lamp,Furniture,Furnishings,1,0.15,51.0,11.61
+ORD-00005,2024-12-15,Customer 179,West,Phoenix,Standing Desk,Furniture,Tables,8,0.2,2880.0,242.62
+ORD-00006,2025-08-29,Customer 108,West,Los Angeles,Printer,Technology,Machines,7,0.15,1785.0,325.02
+ORD-00007,2025-10-25,Customer 167,East,New York,Pen Set,Office Supplies,Art Supplies,2,0.15,20.4,4.78
+ORD-00008,2024-05-16,Customer 173,East,Boston,Mechanical Keyboard,Technology,Accessories,8,0.2,576.0,110.25
+ORD-00009,2024-08-30,Customer 086,South,Atlanta,Printer,Technology,Machines,5,0.1,1350.0,141.18
+ORD-00010,2025-06-26,Customer 086,East,New York,File Cabinet,Furniture,Storage,7,0.2,1008.0,77.45
+ORD-00011,2024-02-09,Customer 042,West,Phoenix,File Cabinet,Furniture,Storage,4,0.0,720.0,130.24
+ORD-00012,2024-08-16,Customer 043,Central,Denver,Desk Lamp,Furniture,Furnishings,5,0.2,240.0,14.61
+ORD-00013,2025-07-01,Customer 039,Central,Detroit,Standing Desk,Furniture,Tables,8,0.1,3240.0,881.33
+ORD-00014,2024-08-10,Customer 011,West,Seattle,Office Chair,Furniture,Chairs,1,0.1,225.0,40.26
+ORD-00015,2024-01-06,Customer 098,West,San Francisco,Desk Lamp,Furniture,Furnishings,1,0.05,57.0,9.17
+ORD-00016,2024-11-17,Customer 116,West,San Francisco,Desk Lamp,Furniture,Furnishings,4,0.15,204.0,18.14
+ORD-00017,2025-04-12,Customer 099,Central,Chicago,Mechanical Keyboard,Technology,Accessories,3,0.0,270.0,68.17
+ORD-00018,2024-03-15,Customer 175,Central,Dallas,Notebook Pack,Office Supplies,Paper,10,0.2,120.0,10.7
+ORD-00019,2024-01-04,Customer 068,East,New York,Standing Desk,Furniture,Tables,2,0.2,720.0,30.53
+ORD-00020,2025-10-07,Customer 140,South,Houston,Wireless Mouse,Technology,Accessories,3,0.0,105.0,14.66
+ORD-00021,2024-04-27,Customer 053,South,Houston,Desk Lamp,Furniture,Furnishings,1,0.2,48.0,5.09
+ORD-00022,2025-08-28,Customer 125,Central,Chicago,Monitor 24 inch,Technology,Computers,1,0.15,187.0,37.04
+ORD-00023,2025-05-18,Customer 004,South,Houston,Notebook Pack,Office Supplies,Paper,6,0.1,81.0,9.73
+ORD-00024,2025-07-27,Customer 122,West,San Francisco,Wireless Mouse,Technology,Accessories,5,0.05,166.25,22.67
+ORD-00025,2025-03-16,Customer 173,West,Seattle,Monitor 24 inch,Technology,Computers,8,0.05,1672.0,113.37
+ORD-00026,2024-07-12,Customer 057,West,Seattle,Standing Desk,Furniture,Tables,2,0.0,900.0,130.01
+ORD-00027,2025-12-15,Customer 097,West,Seattle,Laptop Pro 15,Technology,Computers,4,0.05,4560.0,772.73
+ORD-00028,2025-01-26,Customer 092,East,Boston,Monitor 24 inch,Technology,Computers,8,0.2,1408.0,361.65
+ORD-00029,2024-01-26,Customer 093,South,Houston,Pen Set,Office Supplies,Art Supplies,6,0.0,72.0,19.31
+ORD-00030,2025-03-10,Customer 179,West,Los Angeles,Notebook Pack,Office Supplies,Paper,1,0.2,12.0,-0.01
+ORD-00031,2024-06-21,Customer 064,West,Los Angeles,Monitor 24 inch,Technology,Computers,4,0.05,836.0,129.08
+ORD-00032,2024-10-26,Customer 087,East,Miami,Headphones,Technology,Accessories,1,0.1,108.0,13.55
+ORD-00033,2025-10-06,Customer 169,South,Atlanta,Laptop Pro 15,Technology,Computers,2,0.15,2040.0,143.39
+ORD-00034,2024-11-21,Customer 125,East,Miami,File Cabinet,Furniture,Storage,5,0.2,720.0,10.36
+ORD-00035,2025-02-13,Customer 001,East,New York,File Cabinet,Furniture,Storage,8,0.05,1368.0,105.59
+ORD-00036,2024-04-27,Customer 145,West,Phoenix,Pen Set,Office Supplies,Art Supplies,8,0.1,86.4,15.34
+ORD-00037,2025-12-24,Customer 001,West,Phoenix,Monitor 24 inch,Technology,Computers,3,0.1,594.0,24.59
+ORD-00038,2024-08-12,Customer 035,South,Atlanta,Monitor 24 inch,Technology,Computers,4,0.0,880.0,69.63
+ORD-00039,2025-06-15,Customer 178,South,Nashville,Mechanical Keyboard,Technology,Accessories,10,0.05,855.0,144.51
+ORD-00040,2024-04-22,Customer 078,West,Phoenix,Monitor 24 inch,Technology,Computers,6,0.1,1188.0,86.47
+ORD-00041,2024-05-19,Customer 016,South,Atlanta,Printer,Technology,Machines,10,0.1,2700.0,426.17
+ORD-00042,2025-07-12,Customer 004,Central,Denver,Office Chair,Furniture,Chairs,3,0.15,637.5,107.71
+ORD-00043,2024-01-01,Customer 176,South,Houston,Headphones,Technology,Accessories,2,0.05,228.0,41.34
+ORD-00044,2024-03-30,Customer 022,East,Boston,Mechanical Keyboard,Technology,Accessories,6,0.1,486.0,69.72
+ORD-00045,2025-10-15,Customer 036,East,Boston,Standing Desk,Furniture,Tables,5,0.1,2025.0,463.6
+ORD-00046,2024-11-15,Customer 001,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,10,0.15,765.0,60.23
+ORD-00047,2025-07-03,Customer 134,Central,Dallas,Printer,Technology,Machines,5,0.2,1200.0,250.2
+ORD-00048,2024-05-18,Customer 019,West,San Francisco,Standing Desk,Furniture,Tables,10,0.1,4050.0,625.95
+ORD-00049,2025-05-25,Customer 030,West,Los Angeles,Headphones,Technology,Accessories,5,0.15,510.0,94.36
+ORD-00050,2024-09-15,Customer 012,East,New York,Printer,Technology,Machines,10,0.05,2850.0,804.72
+ORD-00051,2025-11-03,Customer 149,Central,Chicago,Wireless Mouse,Technology,Accessories,5,0.1,157.5,5.92
+ORD-00052,2025-11-20,Customer 190,West,Seattle,Office Chair,Furniture,Chairs,3,0.05,712.5,89.24
+ORD-00053,2024-01-10,Customer 117,Central,Denver,Headphones,Technology,Accessories,7,0.1,756.0,49.85
+ORD-00054,2024-09-17,Customer 171,South,Charlotte,Monitor 24 inch,Technology,Computers,6,0.15,1122.0,136.47
+ORD-00055,2025-10-11,Customer 161,West,San Francisco,Wireless Mouse,Technology,Accessories,4,0.2,112.0,25.65
+ORD-00056,2024-06-20,Customer 068,Central,Denver,Pen Set,Office Supplies,Art Supplies,2,0.0,24.0,2.4
+ORD-00057,2024-01-13,Customer 093,East,Boston,Headphones,Technology,Accessories,9,0.1,972.0,50.13
+ORD-00058,2024-06-16,Customer 134,South,Charlotte,Pen Set,Office Supplies,Art Supplies,1,0.1,10.8,1.57
+ORD-00059,2025-10-03,Customer 055,West,Los Angeles,Standing Desk,Furniture,Tables,4,0.0,1800.0,201.33
+ORD-00060,2025-08-18,Customer 156,Central,Denver,Wireless Mouse,Technology,Accessories,1,0.0,35.0,5.38
+ORD-00061,2024-11-16,Customer 009,South,Atlanta,Office Chair,Furniture,Chairs,6,0.05,1425.0,57.01
+ORD-00062,2024-11-14,Customer 197,South,Atlanta,Monitor 24 inch,Technology,Computers,4,0.0,880.0,212.01
+ORD-00063,2025-09-04,Customer 039,Central,Dallas,Monitor 24 inch,Technology,Computers,5,0.0,1100.0,157.8
+ORD-00064,2024-11-24,Customer 111,East,Philadelphia,Printer,Technology,Machines,5,0.05,1425.0,101.83
+ORD-00065,2025-07-03,Customer 035,Central,Chicago,Monitor 24 inch,Technology,Computers,9,0.05,1881.0,99.35
+ORD-00066,2025-02-22,Customer 093,South,Atlanta,Desk Lamp,Furniture,Furnishings,1,0.15,51.0,7.21
+ORD-00067,2025-08-28,Customer 122,Central,Denver,Mechanical Keyboard,Technology,Accessories,2,0.1,162.0,10.32
+ORD-00068,2024-04-04,Customer 195,West,Los Angeles,Laptop Pro 15,Technology,Computers,6,0.3,5040.0,-26.47
+ORD-00069,2025-08-03,Customer 195,South,Atlanta,Office Chair,Furniture,Chairs,5,0.1,1125.0,276.26
+ORD-00070,2024-11-13,Customer 071,Central,Chicago,Wireless Mouse,Technology,Accessories,7,0.15,208.25,12.05
+ORD-00071,2024-08-23,Customer 022,Central,Chicago,Desk Lamp,Furniture,Furnishings,3,0.2,144.0,19.16
+ORD-00072,2024-11-29,Customer 010,West,Los Angeles,Office Chair,Furniture,Chairs,3,0.15,637.5,152.94
+ORD-00073,2025-01-10,Customer 113,Central,Detroit,Wireless Mouse,Technology,Accessories,10,0.1,315.0,17.34
+ORD-00074,2025-04-03,Customer 188,East,New York,Notebook Pack,Office Supplies,Paper,2,0.15,25.5,1.18
+ORD-00075,2024-05-16,Customer 164,Central,Chicago,Notebook Pack,Office Supplies,Paper,3,0.0,45.0,6.28
+ORD-00076,2025-08-10,Customer 197,West,Seattle,Pen Set,Office Supplies,Art Supplies,10,0.05,114.0,31.97
+ORD-00077,2025-06-30,Customer 043,Central,Chicago,Office Chair,Furniture,Chairs,1,0.1,225.0,39.77
+ORD-00078,2025-05-27,Customer 063,South,Nashville,Notebook Pack,Office Supplies,Paper,5,0.1,67.5,12.93
+ORD-00079,2024-10-22,Customer 160,West,Seattle,Wireless Mouse,Technology,Accessories,5,0.0,175.0,30.17
+ORD-00080,2024-11-15,Customer 068,South,Nashville,Pen Set,Office Supplies,Art Supplies,7,0.2,67.2,4.66
+ORD-00081,2025-07-25,Customer 154,East,Philadelphia,Monitor 24 inch,Technology,Computers,4,0.15,748.0,117.82
+ORD-00082,2024-12-14,Customer 094,South,Nashville,Wireless Mouse,Technology,Accessories,3,0.1,94.5,14.97
+ORD-00083,2024-08-16,Customer 118,Central,Detroit,Pen Set,Office Supplies,Art Supplies,1,0.2,9.6,1.67
+ORD-00084,2024-09-26,Customer 045,Central,Dallas,Office Chair,Furniture,Chairs,8,0.1,1800.0,244.28
+ORD-00085,2024-10-17,Customer 114,Central,Denver,Desk Lamp,Furniture,Furnishings,3,0.3,126.0,16.18
+ORD-00086,2025-12-25,Customer 035,South,Charlotte,Printer,Technology,Machines,2,0.1,540.0,56.19
+ORD-00087,2024-06-13,Customer 118,East,Boston,Monitor 24 inch,Technology,Computers,4,0.0,880.0,204.65
+ORD-00088,2024-01-05,Customer 051,East,New York,Headphones,Technology,Accessories,3,0.15,306.0,60.27
+ORD-00089,2025-01-13,Customer 019,Central,Detroit,Desk Lamp,Furniture,Furnishings,1,0.15,51.0,4.65
+ORD-00090,2024-03-18,Customer 188,South,Nashville,Standing Desk,Furniture,Tables,3,0.15,1147.5,170.25
+ORD-00091,2025-02-13,Customer 180,Central,Denver,Wireless Mouse,Technology,Accessories,2,0.3,49.0,11.37
+ORD-00092,2025-07-27,Customer 099,Central,Dallas,Standing Desk,Furniture,Tables,8,0.15,3060.0,166.48
+ORD-00093,2024-05-11,Customer 038,East,Miami,Desk Lamp,Furniture,Furnishings,6,0.1,324.0,41.37
+ORD-00094,2025-08-23,Customer 150,South,Houston,Pen Set,Office Supplies,Art Supplies,9,0.2,86.4,2.59
+ORD-00095,2024-02-11,Customer 173,West,Phoenix,Headphones,Technology,Accessories,8,0.15,816.0,50.84
+ORD-00096,2024-03-29,Customer 085,East,Philadelphia,Monitor 24 inch,Technology,Computers,10,0.1,1980.0,287.74
+ORD-00097,2025-02-05,Customer 065,West,Los Angeles,Monitor 24 inch,Technology,Computers,3,0.2,528.0,54.62
+ORD-00098,2024-10-22,Customer 171,East,Philadelphia,Monitor 24 inch,Technology,Computers,5,0.0,1100.0,247.7
+ORD-00099,2024-10-21,Customer 146,East,New York,Headphones,Technology,Accessories,7,0.15,714.0,123.41
+ORD-00100,2025-09-07,Customer 103,East,New York,Laptop Pro 15,Technology,Computers,5,0.2,4800.0,671.3
+ORD-00101,2025-06-09,Customer 088,Central,Dallas,Headphones,Technology,Accessories,8,0.15,816.0,179.21
+ORD-00102,2025-11-21,Customer 135,East,Boston,Printer,Technology,Machines,5,0.15,1275.0,266.36
+ORD-00103,2025-09-28,Customer 091,East,Boston,Headphones,Technology,Accessories,1,0.15,102.0,19.12
+ORD-00104,2025-02-25,Customer 021,West,Seattle,Desk Lamp,Furniture,Furnishings,5,0.1,270.0,56.3
+ORD-00105,2024-01-23,Customer 177,East,New York,Laptop Pro 15,Technology,Computers,4,0.2,3840.0,192.88
+ORD-00106,2025-07-28,Customer 092,West,Los Angeles,Monitor 24 inch,Technology,Computers,6,0.0,1320.0,263.77
+ORD-00107,2024-05-22,Customer 058,West,Los Angeles,Desk Lamp,Furniture,Furnishings,3,0.0,180.0,9.29
+ORD-00108,2025-10-26,Customer 038,Central,Chicago,Desk Lamp,Furniture,Furnishings,5,0.05,285.0,18.2
+ORD-00109,2024-05-24,Customer 168,Central,Dallas,File Cabinet,Furniture,Storage,2,0.1,324.0,18.73
+ORD-00110,2024-08-12,Customer 152,Central,Chicago,Mechanical Keyboard,Technology,Accessories,6,0.1,486.0,14.52
+ORD-00111,2025-05-17,Customer 125,East,Miami,Laptop Pro 15,Technology,Computers,6,0.2,5760.0,280.3
+ORD-00112,2025-09-07,Customer 153,East,New York,Desk Lamp,Furniture,Furnishings,5,0.1,270.0,6.51
+ORD-00113,2024-04-13,Customer 089,South,Charlotte,Mechanical Keyboard,Technology,Accessories,6,0.1,486.0,50.23
+ORD-00114,2024-02-08,Customer 025,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,7,0.0,630.0,149.6
+ORD-00115,2024-07-16,Customer 042,East,New York,Laptop Pro 15,Technology,Computers,5,0.1,5400.0,423.77
+ORD-00116,2025-10-07,Customer 104,West,Phoenix,File Cabinet,Furniture,Storage,1,0.1,162.0,15.24
+ORD-00117,2025-08-01,Customer 045,East,New York,Standing Desk,Furniture,Tables,8,0.0,3600.0,709.19
+ORD-00118,2025-01-25,Customer 105,East,Miami,Pen Set,Office Supplies,Art Supplies,4,0.05,45.6,2.93
+ORD-00119,2024-06-27,Customer 010,East,Boston,Printer,Technology,Machines,9,0.0,2700.0,484.7
+ORD-00120,2025-07-07,Customer 088,Central,Detroit,Pen Set,Office Supplies,Art Supplies,10,0.0,120.0,18.01
+ORD-00121,2025-03-23,Customer 004,East,Philadelphia,Headphones,Technology,Accessories,6,0.1,648.0,120.28
+ORD-00122,2025-05-14,Customer 154,Central,Chicago,Monitor 24 inch,Technology,Computers,1,0.0,220.0,62.3
+ORD-00123,2024-01-15,Customer 121,Central,Denver,Printer,Technology,Machines,3,0.15,765.0,183.1
+ORD-00124,2025-09-14,Customer 079,South,Nashville,Headphones,Technology,Accessories,3,0.2,288.0,46.6
+ORD-00125,2025-10-30,Customer 004,Central,Chicago,Desk Lamp,Furniture,Furnishings,10,0.1,540.0,146.47
+ORD-00126,2024-10-15,Customer 105,South,Charlotte,Monitor 24 inch,Technology,Computers,4,0.3,616.0,145.53
+ORD-00127,2025-04-22,Customer 009,West,San Francisco,Wireless Mouse,Technology,Accessories,6,0.1,189.0,14.06
+ORD-00128,2024-08-18,Customer 042,West,Los Angeles,Laptop Pro 15,Technology,Computers,7,0.1,7560.0,1831.61
+ORD-00129,2025-02-23,Customer 037,West,Phoenix,Printer,Technology,Machines,10,0.3,2100.0,48.12
+ORD-00130,2024-06-05,Customer 199,Central,Detroit,Printer,Technology,Machines,4,0.0,1200.0,153.78
+ORD-00131,2025-07-03,Customer 103,South,Charlotte,Desk Lamp,Furniture,Furnishings,6,0.2,288.0,69.66
+ORD-00132,2025-03-16,Customer 157,West,Seattle,Standing Desk,Furniture,Tables,1,0.0,450.0,56.63
+ORD-00133,2024-04-06,Customer 089,South,Charlotte,Mechanical Keyboard,Technology,Accessories,8,0.1,648.0,45.2
+ORD-00134,2025-02-14,Customer 130,West,Seattle,Monitor 24 inch,Technology,Computers,7,0.0,1540.0,448.61
+ORD-00135,2024-10-15,Customer 106,South,Nashville,Desk Lamp,Furniture,Furnishings,9,0.15,459.0,93.07
+ORD-00136,2024-09-10,Customer 082,East,Philadelphia,Notebook Pack,Office Supplies,Paper,3,0.1,40.5,3.39
+ORD-00137,2024-07-14,Customer 059,West,Los Angeles,File Cabinet,Furniture,Storage,2,0.15,306.0,5.23
+ORD-00138,2025-08-20,Customer 144,East,Boston,Mechanical Keyboard,Technology,Accessories,1,0.05,85.5,20.32
+ORD-00139,2025-06-05,Customer 183,West,Seattle,Laptop Pro 15,Technology,Computers,3,0.05,3420.0,802.02
+ORD-00140,2025-05-31,Customer 102,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,5,0.0,450.0,94.68
+ORD-00141,2025-09-26,Customer 144,East,New York,Standing Desk,Furniture,Tables,2,0.05,855.0,141.23
+ORD-00142,2024-04-27,Customer 080,South,Nashville,Mechanical Keyboard,Technology,Accessories,3,0.2,216.0,40.7
+ORD-00143,2024-06-07,Customer 173,East,Philadelphia,Laptop Pro 15,Technology,Computers,4,0.05,4560.0,1135.25
+ORD-00144,2024-08-15,Customer 036,East,Boston,Standing Desk,Furniture,Tables,7,0.2,2520.0,81.04
+ORD-00145,2024-08-03,Customer 134,Central,Denver,Pen Set,Office Supplies,Art Supplies,3,0.2,28.8,5.3
+ORD-00146,2025-11-26,Customer 174,Central,Chicago,Printer,Technology,Machines,9,0.05,2565.0,513.13
+ORD-00147,2024-01-15,Customer 126,West,Seattle,Printer,Technology,Machines,8,0.1,2160.0,211.59
+ORD-00148,2024-06-05,Customer 189,East,Boston,File Cabinet,Furniture,Storage,4,0.0,720.0,60.71
+ORD-00149,2025-10-09,Customer 054,West,Los Angeles,Headphones,Technology,Accessories,1,0.0,120.0,25.87
+ORD-00150,2024-09-17,Customer 179,West,Phoenix,Pen Set,Office Supplies,Art Supplies,1,0.0,12.0,3.44
+ORD-00151,2024-06-05,Customer 071,Central,Denver,Pen Set,Office Supplies,Art Supplies,1,0.1,10.8,0.6
+ORD-00152,2024-02-16,Customer 200,West,Seattle,Monitor 24 inch,Technology,Computers,1,0.1,198.0,40.22
+ORD-00153,2024-11-19,Customer 131,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,8,0.1,648.0,52.41
+ORD-00154,2025-11-15,Customer 001,Central,Denver,Printer,Technology,Machines,3,0.1,810.0,111.49
+ORD-00155,2024-05-09,Customer 087,West,Phoenix,Laptop Pro 15,Technology,Computers,6,0.05,6840.0,524.04
+ORD-00156,2025-02-14,Customer 161,Central,Chicago,Office Chair,Furniture,Chairs,3,0.15,637.5,35.24
+ORD-00157,2024-04-04,Customer 187,West,Los Angeles,Office Chair,Furniture,Chairs,5,0.15,1062.5,179.34
+ORD-00158,2025-09-18,Customer 048,South,Atlanta,Standing Desk,Furniture,Tables,7,0.0,3150.0,810.78
+ORD-00159,2024-10-18,Customer 099,East,Boston,Printer,Technology,Machines,2,0.0,600.0,155.83
+ORD-00160,2024-10-09,Customer 061,South,Atlanta,Printer,Technology,Machines,6,0.15,1530.0,141.94
+ORD-00161,2024-03-09,Customer 116,Central,Detroit,File Cabinet,Furniture,Storage,6,0.05,1026.0,69.82
+ORD-00162,2025-10-21,Customer 079,West,San Francisco,Office Chair,Furniture,Chairs,3,0.15,637.5,25.25
+ORD-00163,2024-01-11,Customer 036,Central,Dallas,Printer,Technology,Machines,6,0.05,1710.0,161.73
+ORD-00164,2024-09-10,Customer 047,South,Houston,File Cabinet,Furniture,Storage,10,0.05,1710.0,443.26
+ORD-00165,2025-07-03,Customer 096,Central,Detroit,Mechanical Keyboard,Technology,Accessories,10,0.0,900.0,176.09
+ORD-00166,2024-05-13,Customer 013,South,Nashville,Notebook Pack,Office Supplies,Paper,5,0.05,71.25,20.26
+ORD-00167,2025-12-12,Customer 078,South,Nashville,Monitor 24 inch,Technology,Computers,2,0.1,396.0,44.75
+ORD-00168,2024-01-23,Customer 199,West,San Francisco,Wireless Mouse,Technology,Accessories,9,0.1,283.5,70.12
+ORD-00169,2024-12-11,Customer 153,West,Los Angeles,Pen Set,Office Supplies,Art Supplies,8,0.15,81.6,2.67
+ORD-00170,2024-10-28,Customer 130,Central,Dallas,Headphones,Technology,Accessories,3,0.2,288.0,4.37
+ORD-00171,2024-12-28,Customer 094,East,Miami,Standing Desk,Furniture,Tables,8,0.1,3240.0,431.67
+ORD-00172,2025-01-30,Customer 022,South,Atlanta,Notebook Pack,Office Supplies,Paper,9,0.15,114.75,6.1
+ORD-00173,2024-08-05,Customer 128,South,Houston,Monitor 24 inch,Technology,Computers,3,0.05,627.0,90.3
+ORD-00174,2024-05-20,Customer 130,East,Boston,Monitor 24 inch,Technology,Computers,3,0.1,594.0,152.17
+ORD-00175,2025-09-07,Customer 134,West,San Francisco,Monitor 24 inch,Technology,Computers,2,0.15,374.0,30.36
+ORD-00176,2024-07-28,Customer 148,Central,Chicago,Monitor 24 inch,Technology,Computers,8,0.05,1672.0,68.06
+ORD-00177,2025-09-14,Customer 197,West,Los Angeles,Office Chair,Furniture,Chairs,10,0.1,2250.0,568.99
+ORD-00178,2025-09-07,Customer 100,South,Charlotte,File Cabinet,Furniture,Storage,1,0.0,180.0,32.08
+ORD-00179,2025-11-13,Customer 183,East,Boston,Pen Set,Office Supplies,Art Supplies,8,0.1,86.4,18.13
+ORD-00180,2025-04-04,Customer 018,Central,Chicago,Printer,Technology,Machines,7,0.2,1680.0,334.49
+ORD-00181,2024-12-21,Customer 132,West,Los Angeles,Monitor 24 inch,Technology,Computers,7,0.2,1232.0,173.29
+ORD-00182,2024-11-19,Customer 059,Central,Denver,Headphones,Technology,Accessories,3,0.15,306.0,49.99
+ORD-00183,2024-05-12,Customer 183,East,New York,Printer,Technology,Machines,1,0.15,255.0,1.69
+ORD-00184,2024-05-06,Customer 034,Central,Detroit,Laptop Pro 15,Technology,Computers,4,0.1,4320.0,210.43
+ORD-00185,2024-04-15,Customer 113,West,Phoenix,Laptop Pro 15,Technology,Computers,9,0.1,9720.0,1145.92
+ORD-00186,2025-08-26,Customer 113,Central,Chicago,Headphones,Technology,Accessories,5,0.0,600.0,96.63
+ORD-00187,2025-01-12,Customer 079,South,Houston,File Cabinet,Furniture,Storage,1,0.1,162.0,35.07
+ORD-00188,2024-02-20,Customer 098,West,San Francisco,Headphones,Technology,Accessories,5,0.1,540.0,70.45
+ORD-00189,2024-01-29,Customer 146,West,Phoenix,Office Chair,Furniture,Chairs,8,0.3,1400.0,294.18
+ORD-00190,2025-04-06,Customer 193,West,San Francisco,Headphones,Technology,Accessories,8,0.1,864.0,217.43
+ORD-00191,2024-10-22,Customer 107,Central,Dallas,Mechanical Keyboard,Technology,Accessories,5,0.1,405.0,37.83
+ORD-00192,2024-10-23,Customer 175,Central,Chicago,Printer,Technology,Machines,9,0.1,2430.0,328.05
+ORD-00193,2025-12-26,Customer 198,East,Philadelphia,Notebook Pack,Office Supplies,Paper,1,0.1,13.5,1.4
+ORD-00194,2025-02-10,Customer 072,West,San Francisco,Desk Lamp,Furniture,Furnishings,4,0.15,204.0,20.99
+ORD-00195,2025-09-04,Customer 128,East,Miami,File Cabinet,Furniture,Storage,3,0.0,540.0,36.21
+ORD-00196,2025-02-08,Customer 185,Central,Denver,Headphones,Technology,Accessories,2,0.1,216.0,22.12
+ORD-00197,2024-12-11,Customer 022,East,Boston,Standing Desk,Furniture,Tables,8,0.2,2880.0,673.86
+ORD-00198,2025-09-13,Customer 169,South,Charlotte,Laptop Pro 15,Technology,Computers,7,0.1,7560.0,1158.65
+ORD-00199,2025-02-23,Customer 112,West,San Francisco,Mechanical Keyboard,Technology,Accessories,9,0.05,769.5,161.44
+ORD-00200,2024-06-30,Customer 142,Central,Dallas,Pen Set,Office Supplies,Art Supplies,2,0.15,20.4,3.51
+ORD-00201,2024-01-01,Customer 022,East,Miami,Monitor 24 inch,Technology,Computers,4,0.2,704.0,137.49
+ORD-00202,2025-07-20,Customer 172,East,New York,Desk Lamp,Furniture,Furnishings,6,0.0,360.0,19.87
+ORD-00203,2025-01-05,Customer 052,Central,Chicago,File Cabinet,Furniture,Storage,3,0.15,459.0,113.24
+ORD-00204,2025-10-22,Customer 179,Central,Chicago,Notebook Pack,Office Supplies,Paper,8,0.2,96.0,10.77
+ORD-00205,2025-03-06,Customer 123,South,Nashville,Desk Lamp,Furniture,Furnishings,3,0.1,162.0,41.01
+ORD-00206,2024-11-04,Customer 065,West,Phoenix,Headphones,Technology,Accessories,2,0.3,168.0,32.16
+ORD-00207,2024-05-16,Customer 121,West,Los Angeles,Office Chair,Furniture,Chairs,3,0.15,637.5,126.84
+ORD-00208,2024-07-20,Customer 071,Central,Chicago,Laptop Pro 15,Technology,Computers,6,0.15,6120.0,783.28
+ORD-00209,2025-03-11,Customer 196,Central,Chicago,Laptop Pro 15,Technology,Computers,2,0.15,2040.0,422.14
+ORD-00210,2024-11-08,Customer 147,West,Phoenix,Pen Set,Office Supplies,Art Supplies,8,0.0,96.0,21.62
+ORD-00211,2024-04-26,Customer 140,West,Los Angeles,Office Chair,Furniture,Chairs,1,0.0,250.0,62.28
+ORD-00212,2025-10-27,Customer 129,West,Phoenix,Monitor 24 inch,Technology,Computers,7,0.1,1386.0,90.46
+ORD-00213,2025-07-28,Customer 146,South,Houston,Printer,Technology,Machines,2,0.05,570.0,55.75
+ORD-00214,2024-08-31,Customer 154,West,Seattle,Wireless Mouse,Technology,Accessories,10,0.1,315.0,27.07
+ORD-00215,2025-06-20,Customer 026,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,6,0.2,432.0,77.2
+ORD-00216,2025-08-24,Customer 192,West,Seattle,Laptop Pro 15,Technology,Computers,2,0.2,1920.0,45.42
+ORD-00217,2024-03-15,Customer 055,East,Boston,Standing Desk,Furniture,Tables,2,0.1,810.0,190.01
+ORD-00218,2025-01-20,Customer 119,West,San Francisco,Laptop Pro 15,Technology,Computers,10,0.2,9600.0,1205.06
+ORD-00219,2024-07-28,Customer 079,East,Philadelphia,Desk Lamp,Furniture,Furnishings,8,0.15,408.0,68.7
+ORD-00220,2025-04-19,Customer 169,West,Los Angeles,Laptop Pro 15,Technology,Computers,2,0.1,2160.0,332.93
+ORD-00221,2025-02-21,Customer 032,South,Houston,File Cabinet,Furniture,Storage,7,0.0,1260.0,282.42
+ORD-00222,2024-12-12,Customer 001,West,Los Angeles,Laptop Pro 15,Technology,Computers,3,0.1,3240.0,530.33
+ORD-00223,2025-06-12,Customer 103,East,Boston,Wireless Mouse,Technology,Accessories,8,0.15,238.0,37.81
+ORD-00224,2025-10-01,Customer 149,South,Houston,Wireless Mouse,Technology,Accessories,7,0.1,220.5,29.16
+ORD-00225,2024-06-27,Customer 115,Central,Dallas,Monitor 24 inch,Technology,Computers,8,0.15,1496.0,124.35
+ORD-00226,2024-06-30,Customer 056,East,Miami,Notebook Pack,Office Supplies,Paper,7,0.0,105.0,20.65
+ORD-00227,2025-10-25,Customer 155,East,Boston,Printer,Technology,Machines,6,0.15,1530.0,315.06
+ORD-00228,2024-01-25,Customer 186,East,Philadelphia,Standing Desk,Furniture,Tables,7,0.2,2520.0,175.26
+ORD-00229,2024-06-28,Customer 013,Central,Denver,Laptop Pro 15,Technology,Computers,5,0.15,5100.0,484.95
+ORD-00230,2025-12-10,Customer 191,South,Houston,Laptop Pro 15,Technology,Computers,7,0.3,5880.0,587.54
+ORD-00231,2025-05-15,Customer 101,Central,Chicago,Mechanical Keyboard,Technology,Accessories,1,0.2,72.0,8.33
+ORD-00232,2024-06-09,Customer 173,Central,Chicago,Wireless Mouse,Technology,Accessories,1,0.2,28.0,4.37
+ORD-00233,2024-06-25,Customer 145,Central,Chicago,Standing Desk,Furniture,Tables,9,0.2,3240.0,147.27
+ORD-00234,2024-10-11,Customer 121,East,Miami,Monitor 24 inch,Technology,Computers,5,0.2,880.0,44.68
+ORD-00235,2024-03-03,Customer 081,West,Phoenix,Pen Set,Office Supplies,Art Supplies,5,0.15,51.0,2.12
+ORD-00236,2025-10-23,Customer 168,Central,Dallas,Notebook Pack,Office Supplies,Paper,3,0.0,45.0,10.29
+ORD-00237,2025-10-27,Customer 183,South,Houston,Printer,Technology,Machines,5,0.1,1350.0,146.57
+ORD-00238,2024-06-04,Customer 018,West,Los Angeles,Office Chair,Furniture,Chairs,3,0.1,675.0,144.91
+ORD-00239,2025-04-13,Customer 082,Central,Chicago,Printer,Technology,Machines,9,0.05,2565.0,215.94
+ORD-00240,2024-02-18,Customer 132,West,Los Angeles,File Cabinet,Furniture,Storage,9,0.05,1539.0,421.37
+ORD-00241,2024-03-24,Customer 047,East,Miami,Desk Lamp,Furniture,Furnishings,6,0.3,252.0,59.6
+ORD-00242,2024-12-26,Customer 155,West,Seattle,File Cabinet,Furniture,Storage,1,0.2,144.0,19.43
+ORD-00243,2025-11-19,Customer 090,East,Philadelphia,Laptop Pro 15,Technology,Computers,7,0.2,6720.0,1603.48
+ORD-00244,2024-05-27,Customer 174,Central,Dallas,Notebook Pack,Office Supplies,Paper,7,0.1,94.5,25.45
+ORD-00245,2025-09-21,Customer 131,East,New York,Desk Lamp,Furniture,Furnishings,10,0.0,600.0,82.75
+ORD-00246,2024-12-07,Customer 161,Central,Chicago,Standing Desk,Furniture,Tables,10,0.0,4500.0,709.72
+ORD-00247,2025-04-20,Customer 107,Central,Denver,Office Chair,Furniture,Chairs,4,0.05,950.0,221.98
+ORD-00248,2024-03-03,Customer 052,South,Nashville,Wireless Mouse,Technology,Accessories,8,0.0,280.0,69.39
+ORD-00249,2025-12-01,Customer 046,West,San Francisco,Notebook Pack,Office Supplies,Paper,6,0.0,90.0,16.75
+ORD-00250,2024-12-25,Customer 062,East,Boston,Notebook Pack,Office Supplies,Paper,4,0.2,48.0,6.74
+ORD-00251,2025-07-14,Customer 144,West,San Francisco,File Cabinet,Furniture,Storage,4,0.15,612.0,73.13
+ORD-00252,2024-11-22,Customer 134,South,Nashville,Laptop Pro 15,Technology,Computers,2,0.05,2280.0,459.09
+ORD-00253,2024-05-20,Customer 078,South,Atlanta,Headphones,Technology,Accessories,2,0.0,240.0,44.74
+ORD-00254,2024-08-02,Customer 161,East,Philadelphia,Monitor 24 inch,Technology,Computers,4,0.1,792.0,170.35
+ORD-00255,2025-03-10,Customer 195,South,Charlotte,File Cabinet,Furniture,Storage,5,0.0,900.0,262.64
+ORD-00256,2025-12-23,Customer 002,East,Philadelphia,Notebook Pack,Office Supplies,Paper,8,0.2,96.0,10.85
+ORD-00257,2024-11-13,Customer 044,Central,Detroit,Mechanical Keyboard,Technology,Accessories,6,0.1,486.0,77.01
+ORD-00258,2024-02-01,Customer 098,West,San Francisco,Office Chair,Furniture,Chairs,4,0.1,900.0,174.52
+ORD-00259,2025-10-31,Customer 168,Central,Detroit,Monitor 24 inch,Technology,Computers,7,0.05,1463.0,62.32
+ORD-00260,2024-10-11,Customer 023,West,Seattle,File Cabinet,Furniture,Storage,8,0.0,1440.0,211.57
+ORD-00261,2024-10-31,Customer 084,South,Houston,Office Chair,Furniture,Chairs,2,0.1,450.0,103.85
+ORD-00262,2025-03-04,Customer 012,Central,Denver,Mechanical Keyboard,Technology,Accessories,7,0.15,535.5,95.39
+ORD-00263,2025-04-21,Customer 016,Central,Dallas,Pen Set,Office Supplies,Art Supplies,2,0.15,20.4,1.58
+ORD-00264,2024-10-12,Customer 134,West,San Francisco,Mechanical Keyboard,Technology,Accessories,2,0.0,180.0,31.38
+ORD-00265,2024-05-23,Customer 012,East,Boston,Mechanical Keyboard,Technology,Accessories,8,0.1,648.0,152.39
+ORD-00266,2025-02-27,Customer 051,West,Los Angeles,Office Chair,Furniture,Chairs,2,0.1,450.0,33.32
+ORD-00267,2024-01-19,Customer 006,East,Philadelphia,Printer,Technology,Machines,9,0.2,2160.0,84.62
+ORD-00268,2024-01-18,Customer 048,West,Los Angeles,Office Chair,Furniture,Chairs,1,0.05,237.5,29.81
+ORD-00269,2025-08-12,Customer 192,South,Charlotte,Headphones,Technology,Accessories,9,0.05,1026.0,248.98
+ORD-00270,2025-01-05,Customer 037,Central,Chicago,Laptop Pro 15,Technology,Computers,1,0.1,1080.0,71.56
+ORD-00271,2024-06-23,Customer 017,East,Boston,Desk Lamp,Furniture,Furnishings,10,0.1,540.0,81.44
+ORD-00272,2024-07-12,Customer 011,East,New York,Printer,Technology,Machines,10,0.1,2700.0,520.75
+ORD-00273,2025-05-16,Customer 035,East,New York,Wireless Mouse,Technology,Accessories,2,0.1,63.0,6.93
+ORD-00274,2024-04-22,Customer 140,Central,Dallas,Desk Lamp,Furniture,Furnishings,6,0.1,324.0,27.83
+ORD-00275,2024-04-23,Customer 169,East,Boston,Laptop Pro 15,Technology,Computers,6,0.2,5760.0,1326.77
+ORD-00276,2024-08-09,Customer 190,South,Charlotte,File Cabinet,Furniture,Storage,1,0.1,162.0,37.4
+ORD-00277,2025-11-08,Customer 004,East,Philadelphia,Monitor 24 inch,Technology,Computers,7,0.2,1232.0,47.16
+ORD-00278,2025-10-05,Customer 121,South,Atlanta,Headphones,Technology,Accessories,8,0.1,864.0,228.32
+ORD-00279,2024-09-20,Customer 012,South,Houston,Headphones,Technology,Accessories,2,0.2,192.0,36.67
+ORD-00280,2024-02-24,Customer 125,West,Phoenix,Wireless Mouse,Technology,Accessories,8,0.2,224.0,37.07
+ORD-00281,2025-10-04,Customer 140,South,Charlotte,Printer,Technology,Machines,9,0.05,2565.0,412.55
+ORD-00282,2025-04-02,Customer 124,West,Seattle,Pen Set,Office Supplies,Art Supplies,6,0.2,57.6,8.64
+ORD-00283,2024-06-10,Customer 112,South,Nashville,Mechanical Keyboard,Technology,Accessories,5,0.0,450.0,43.4
+ORD-00284,2025-01-14,Customer 014,East,Miami,Printer,Technology,Machines,9,0.2,2160.0,446.05
+ORD-00285,2024-03-27,Customer 149,South,Houston,Monitor 24 inch,Technology,Computers,9,0.1,1782.0,129.14
+ORD-00286,2024-02-24,Customer 087,South,Nashville,Pen Set,Office Supplies,Art Supplies,1,0.0,12.0,2.11
+ORD-00287,2025-04-20,Customer 038,South,Houston,Headphones,Technology,Accessories,3,0.1,324.0,12.09
+ORD-00288,2024-06-26,Customer 074,Central,Detroit,Office Chair,Furniture,Chairs,9,0.3,1575.0,392.54
+ORD-00289,2025-01-25,Customer 051,East,New York,Monitor 24 inch,Technology,Computers,2,0.0,440.0,103.47
+ORD-00290,2024-12-14,Customer 120,West,San Francisco,Laptop Pro 15,Technology,Computers,4,0.1,4320.0,1167.11
+ORD-00291,2024-01-08,Customer 057,East,New York,Wireless Mouse,Technology,Accessories,4,0.15,119.0,9.05
+ORD-00292,2024-11-08,Customer 018,West,Seattle,Laptop Pro 15,Technology,Computers,2,0.2,1920.0,83.36
+ORD-00293,2025-03-18,Customer 048,Central,Detroit,Monitor 24 inch,Technology,Computers,3,0.1,594.0,36.93
+ORD-00294,2024-11-23,Customer 180,East,New York,Standing Desk,Furniture,Tables,3,0.0,1350.0,195.07
+ORD-00295,2024-02-23,Customer 075,South,Atlanta,Standing Desk,Furniture,Tables,1,0.0,450.0,111.59
+ORD-00296,2024-08-26,Customer 126,Central,Detroit,File Cabinet,Furniture,Storage,6,0.1,972.0,114.45
+ORD-00297,2024-08-16,Customer 033,South,Charlotte,Printer,Technology,Machines,8,0.1,2160.0,527.99
+ORD-00298,2025-08-01,Customer 084,West,Los Angeles,Headphones,Technology,Accessories,3,0.2,288.0,32.66
+ORD-00299,2024-02-20,Customer 146,South,Houston,Headphones,Technology,Accessories,5,0.0,600.0,79.86
+ORD-00300,2025-08-31,Customer 030,South,Atlanta,Mechanical Keyboard,Technology,Accessories,1,0.15,76.5,9.41
+ORD-00301,2025-08-26,Customer 177,East,Miami,Mechanical Keyboard,Technology,Accessories,10,0.0,900.0,262.41
+ORD-00302,2024-09-20,Customer 161,Central,Detroit,Mechanical Keyboard,Technology,Accessories,7,0.0,630.0,126.12
+ORD-00303,2025-02-21,Customer 042,Central,Detroit,Office Chair,Furniture,Chairs,10,0.1,2250.0,419.18
+ORD-00304,2024-04-05,Customer 186,West,Seattle,Desk Lamp,Furniture,Furnishings,1,0.1,54.0,12.01
+ORD-00305,2024-03-28,Customer 140,East,New York,Notebook Pack,Office Supplies,Paper,9,0.15,114.75,30.3
+ORD-00306,2024-03-18,Customer 018,East,Miami,Desk Lamp,Furniture,Furnishings,8,0.2,384.0,87.43
+ORD-00307,2024-10-14,Customer 182,West,San Francisco,Laptop Pro 15,Technology,Computers,7,0.1,7560.0,709.54
+ORD-00308,2024-04-29,Customer 104,East,Boston,Desk Lamp,Furniture,Furnishings,10,0.3,420.0,50.9
+ORD-00309,2025-05-05,Customer 130,West,Phoenix,Office Chair,Furniture,Chairs,7,0.2,1400.0,-19.85
+ORD-00310,2025-03-27,Customer 002,West,Los Angeles,File Cabinet,Furniture,Storage,5,0.1,810.0,26.56
+ORD-00311,2025-05-14,Customer 088,West,San Francisco,Laptop Pro 15,Technology,Computers,5,0.2,4800.0,550.58
+ORD-00312,2024-06-13,Customer 188,South,Houston,Desk Lamp,Furniture,Furnishings,5,0.1,270.0,63.85
+ORD-00313,2024-06-30,Customer 005,East,New York,Office Chair,Furniture,Chairs,1,0.0,250.0,24.5
+ORD-00314,2025-04-13,Customer 181,South,Atlanta,Notebook Pack,Office Supplies,Paper,8,0.15,102.0,8.4
+ORD-00315,2024-01-07,Customer 127,East,Miami,Desk Lamp,Furniture,Furnishings,1,0.0,60.0,13.05
+ORD-00316,2024-11-25,Customer 143,East,Philadelphia,Office Chair,Furniture,Chairs,4,0.1,900.0,60.39
+ORD-00317,2025-11-03,Customer 132,East,New York,Mechanical Keyboard,Technology,Accessories,9,0.15,688.5,47.04
+ORD-00318,2024-05-30,Customer 151,East,New York,Headphones,Technology,Accessories,9,0.0,1080.0,142.07
+ORD-00319,2024-03-25,Customer 168,West,Los Angeles,Mechanical Keyboard,Technology,Accessories,5,0.0,450.0,45.68
+ORD-00320,2024-05-26,Customer 189,Central,Dallas,Headphones,Technology,Accessories,4,0.2,384.0,90.06
+ORD-00321,2025-09-15,Customer 053,West,Seattle,Wireless Mouse,Technology,Accessories,3,0.1,94.5,11.27
+ORD-00322,2025-01-15,Customer 101,Central,Dallas,Wireless Mouse,Technology,Accessories,3,0.0,105.0,13.17
+ORD-00323,2025-07-01,Customer 012,Central,Chicago,Wireless Mouse,Technology,Accessories,5,0.15,148.75,16.65
+ORD-00324,2024-10-11,Customer 056,West,Phoenix,Notebook Pack,Office Supplies,Paper,10,0.1,135.0,6.18
+ORD-00325,2025-11-30,Customer 077,West,San Francisco,Mechanical Keyboard,Technology,Accessories,1,0.1,81.0,11.27
+ORD-00326,2024-03-22,Customer 078,Central,Dallas,Headphones,Technology,Accessories,5,0.3,420.0,5.32
+ORD-00327,2025-05-28,Customer 033,East,New York,Office Chair,Furniture,Chairs,6,0.15,1275.0,83.21
+ORD-00328,2025-12-09,Customer 051,West,Los Angeles,Laptop Pro 15,Technology,Computers,7,0.05,7980.0,688.08
+ORD-00329,2025-06-06,Customer 143,South,Houston,Office Chair,Furniture,Chairs,9,0.2,1800.0,47.86
+ORD-00330,2025-01-20,Customer 010,West,Seattle,Laptop Pro 15,Technology,Computers,3,0.2,2880.0,164.09
+ORD-00331,2025-12-07,Customer 080,Central,Dallas,Standing Desk,Furniture,Tables,2,0.0,900.0,206.48
+ORD-00332,2025-04-15,Customer 098,South,Nashville,Office Chair,Furniture,Chairs,3,0.0,750.0,187.85
+ORD-00333,2024-04-28,Customer 053,West,Los Angeles,Desk Lamp,Furniture,Furnishings,9,0.0,540.0,51.39
+ORD-00334,2025-01-30,Customer 121,West,Seattle,Desk Lamp,Furniture,Furnishings,7,0.15,357.0,31.49
+ORD-00335,2025-06-15,Customer 093,West,Phoenix,Printer,Technology,Machines,9,0.1,2430.0,439.68
+ORD-00336,2024-09-17,Customer 028,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,2,0.1,162.0,15.49
+ORD-00337,2024-09-12,Customer 098,West,Los Angeles,Laptop Pro 15,Technology,Computers,5,0.2,4800.0,672.85
+ORD-00338,2024-08-13,Customer 017,Central,Dallas,Laptop Pro 15,Technology,Computers,4,0.15,4080.0,542.0
+ORD-00339,2024-02-22,Customer 174,West,Seattle,Monitor 24 inch,Technology,Computers,2,0.0,440.0,119.28
+ORD-00340,2025-05-14,Customer 190,East,New York,File Cabinet,Furniture,Storage,9,0.05,1539.0,316.95
+ORD-00341,2025-05-20,Customer 059,South,Atlanta,Mechanical Keyboard,Technology,Accessories,9,0.1,729.0,94.82
+ORD-00342,2024-12-29,Customer 049,South,Houston,Notebook Pack,Office Supplies,Paper,6,0.05,85.5,17.93
+ORD-00343,2024-10-06,Customer 159,Central,Denver,Printer,Technology,Machines,6,0.15,1530.0,322.72
+ORD-00344,2025-08-15,Customer 098,East,Philadelphia,Notebook Pack,Office Supplies,Paper,8,0.2,96.0,21.2
+ORD-00345,2025-12-14,Customer 080,Central,Dallas,Notebook Pack,Office Supplies,Paper,6,0.05,85.5,14.54
+ORD-00346,2024-06-06,Customer 196,East,Philadelphia,Notebook Pack,Office Supplies,Paper,1,0.1,13.5,3.61
+ORD-00347,2025-09-23,Customer 164,East,Boston,Mechanical Keyboard,Technology,Accessories,4,0.15,306.0,60.71
+ORD-00348,2024-02-28,Customer 124,West,San Francisco,Notebook Pack,Office Supplies,Paper,7,0.1,94.5,4.11
+ORD-00349,2025-12-27,Customer 196,South,Nashville,Desk Lamp,Furniture,Furnishings,2,0.0,120.0,32.33
+ORD-00350,2024-05-07,Customer 181,East,Philadelphia,File Cabinet,Furniture,Storage,9,0.1,1458.0,51.01
+ORD-00351,2025-12-21,Customer 165,West,Phoenix,File Cabinet,Furniture,Storage,8,0.0,1440.0,216.61
+ORD-00352,2024-04-24,Customer 077,East,New York,Wireless Mouse,Technology,Accessories,8,0.2,224.0,36.28
+ORD-00353,2024-07-27,Customer 062,East,Boston,Standing Desk,Furniture,Tables,7,0.0,3150.0,561.64
+ORD-00354,2025-06-09,Customer 109,South,Charlotte,Laptop Pro 15,Technology,Computers,4,0.1,4320.0,389.29
+ORD-00355,2025-06-04,Customer 068,Central,Chicago,Monitor 24 inch,Technology,Computers,2,0.1,396.0,44.93
+ORD-00356,2025-07-05,Customer 010,Central,Denver,Laptop Pro 15,Technology,Computers,3,0.3,2520.0,275.92
+ORD-00357,2024-08-24,Customer 197,West,Seattle,Standing Desk,Furniture,Tables,6,0.0,2700.0,438.91
+ORD-00358,2024-10-07,Customer 188,East,Philadelphia,Monitor 24 inch,Technology,Computers,5,0.0,1100.0,249.04
+ORD-00359,2024-12-24,Customer 092,East,New York,Mechanical Keyboard,Technology,Accessories,8,0.0,720.0,209.05
+ORD-00360,2024-07-19,Customer 049,West,San Francisco,Office Chair,Furniture,Chairs,6,0.0,1500.0,83.19
+ORD-00361,2024-10-04,Customer 062,West,Los Angeles,Mechanical Keyboard,Technology,Accessories,6,0.0,540.0,90.14
+ORD-00362,2024-08-22,Customer 171,Central,Dallas,Laptop Pro 15,Technology,Computers,1,0.1,1080.0,29.36
+ORD-00363,2025-05-08,Customer 141,West,Los Angeles,Laptop Pro 15,Technology,Computers,4,0.0,4800.0,1154.27
+ORD-00364,2024-01-04,Customer 043,East,New York,Monitor 24 inch,Technology,Computers,5,0.0,1100.0,202.27
+ORD-00365,2025-10-27,Customer 095,West,San Francisco,Monitor 24 inch,Technology,Computers,3,0.2,528.0,109.38
+ORD-00366,2025-03-17,Customer 021,West,San Francisco,Standing Desk,Furniture,Tables,9,0.05,3847.5,1079.71
+ORD-00367,2024-01-29,Customer 116,West,San Francisco,Notebook Pack,Office Supplies,Paper,1,0.05,14.25,2.2
+ORD-00368,2024-04-18,Customer 005,South,Nashville,Mechanical Keyboard,Technology,Accessories,6,0.05,513.0,37.68
+ORD-00369,2025-09-01,Customer 057,South,Houston,Monitor 24 inch,Technology,Computers,6,0.3,924.0,54.87
+ORD-00370,2025-12-27,Customer 131,South,Atlanta,Headphones,Technology,Accessories,10,0.0,1200.0,306.18
+ORD-00371,2024-03-15,Customer 067,East,Miami,Standing Desk,Furniture,Tables,5,0.2,1800.0,350.3
+ORD-00372,2024-05-25,Customer 055,West,Los Angeles,Desk Lamp,Furniture,Furnishings,5,0.15,255.0,12.56
+ORD-00373,2024-05-07,Customer 184,East,Boston,Laptop Pro 15,Technology,Computers,10,0.0,12000.0,3499.68
+ORD-00374,2024-02-11,Customer 117,East,Philadelphia,Standing Desk,Furniture,Tables,5,0.3,1575.0,148.83
+ORD-00375,2024-12-21,Customer 066,South,Atlanta,Mechanical Keyboard,Technology,Accessories,6,0.05,513.0,138.98
+ORD-00376,2024-02-10,Customer 191,West,San Francisco,Monitor 24 inch,Technology,Computers,8,0.0,1760.0,356.49
+ORD-00377,2024-02-03,Customer 017,East,New York,Laptop Pro 15,Technology,Computers,2,0.2,1920.0,17.86
+ORD-00378,2024-01-17,Customer 100,West,San Francisco,Office Chair,Furniture,Chairs,6,0.15,1275.0,273.08
+ORD-00379,2025-11-07,Customer 117,East,Boston,Standing Desk,Furniture,Tables,1,0.1,405.0,110.58
+ORD-00380,2024-06-01,Customer 036,Central,Denver,Printer,Technology,Machines,4,0.0,1200.0,89.09
+ORD-00381,2025-01-12,Customer 197,East,New York,Laptop Pro 15,Technology,Computers,10,0.1,10800.0,359.75
+ORD-00382,2025-08-10,Customer 196,East,New York,Mechanical Keyboard,Technology,Accessories,3,0.15,229.5,33.25
+ORD-00383,2025-08-21,Customer 170,East,Boston,Wireless Mouse,Technology,Accessories,9,0.05,299.25,85.27
+ORD-00384,2025-09-20,Customer 030,East,New York,Headphones,Technology,Accessories,3,0.05,342.0,80.68
+ORD-00385,2024-12-07,Customer 129,Central,Chicago,Pen Set,Office Supplies,Art Supplies,6,0.0,72.0,9.85
+ORD-00386,2024-01-27,Customer 156,South,Charlotte,Notebook Pack,Office Supplies,Paper,1,0.0,15.0,2.57
+ORD-00387,2024-10-13,Customer 027,South,Houston,Pen Set,Office Supplies,Art Supplies,6,0.2,57.6,4.32
+ORD-00388,2025-10-07,Customer 177,Central,Chicago,Mechanical Keyboard,Technology,Accessories,4,0.1,324.0,71.85
+ORD-00389,2025-12-31,Customer 059,East,Philadelphia,Desk Lamp,Furniture,Furnishings,8,0.3,336.0,17.71
+ORD-00390,2024-06-16,Customer 146,Central,Dallas,Desk Lamp,Furniture,Furnishings,9,0.05,513.0,130.92
+ORD-00391,2025-09-01,Customer 018,East,Miami,Wireless Mouse,Technology,Accessories,4,0.15,119.0,19.74
+ORD-00392,2024-09-24,Customer 172,West,San Francisco,Notebook Pack,Office Supplies,Paper,10,0.05,142.5,20.8
+ORD-00393,2025-03-30,Customer 071,South,Houston,Printer,Technology,Machines,10,0.05,2850.0,400.57
+ORD-00394,2025-11-15,Customer 137,West,Seattle,Wireless Mouse,Technology,Accessories,6,0.0,210.0,56.02
+ORD-00395,2025-02-04,Customer 179,South,Charlotte,File Cabinet,Furniture,Storage,1,0.05,171.0,48.13
+ORD-00396,2025-04-20,Customer 158,East,Miami,Pen Set,Office Supplies,Art Supplies,4,0.1,43.2,10.36
+ORD-00397,2025-12-02,Customer 156,Central,Chicago,Wireless Mouse,Technology,Accessories,7,0.3,171.5,10.43
+ORD-00398,2025-09-25,Customer 159,Central,Dallas,Pen Set,Office Supplies,Art Supplies,1,0.15,10.2,0.77
+ORD-00399,2025-07-11,Customer 055,South,Houston,Laptop Pro 15,Technology,Computers,8,0.0,9600.0,598.31
+ORD-00400,2025-07-29,Customer 135,Central,Chicago,Desk Lamp,Furniture,Furnishings,10,0.0,600.0,77.34
+ORD-00401,2024-05-09,Customer 108,Central,Chicago,Laptop Pro 15,Technology,Computers,6,0.0,7200.0,706.06
+ORD-00402,2024-12-28,Customer 103,West,Phoenix,Headphones,Technology,Accessories,5,0.1,540.0,71.1
+ORD-00403,2025-12-05,Customer 108,East,Boston,File Cabinet,Furniture,Storage,10,0.15,1530.0,415.82
+ORD-00404,2025-11-23,Customer 041,West,San Francisco,Notebook Pack,Office Supplies,Paper,9,0.2,108.0,19.29
+ORD-00405,2024-10-18,Customer 119,Central,Denver,Printer,Technology,Machines,2,0.0,600.0,31.16
+ORD-00406,2025-01-05,Customer 058,East,New York,Pen Set,Office Supplies,Art Supplies,5,0.1,54.0,5.38
+ORD-00407,2024-01-29,Customer 078,Central,Denver,Printer,Technology,Machines,6,0.1,1620.0,377.89
+ORD-00408,2024-05-28,Customer 195,West,Phoenix,Pen Set,Office Supplies,Art Supplies,7,0.15,71.4,17.43
+ORD-00409,2024-10-22,Customer 067,West,Seattle,Mechanical Keyboard,Technology,Accessories,5,0.1,405.0,18.28
+ORD-00410,2024-01-11,Customer 007,Central,Chicago,Wireless Mouse,Technology,Accessories,9,0.15,267.75,17.56
+ORD-00411,2025-05-26,Customer 088,West,San Francisco,Headphones,Technology,Accessories,1,0.15,102.0,8.84
+ORD-00412,2025-11-06,Customer 137,West,Los Angeles,Desk Lamp,Furniture,Furnishings,7,0.0,420.0,43.83
+ORD-00413,2024-04-22,Customer 004,West,Phoenix,Monitor 24 inch,Technology,Computers,10,0.15,1870.0,443.58
+ORD-00414,2024-07-05,Customer 101,South,Nashville,Pen Set,Office Supplies,Art Supplies,7,0.0,84.0,5.63
+ORD-00415,2024-08-14,Customer 056,Central,Denver,Printer,Technology,Machines,4,0.15,1020.0,134.96
+ORD-00416,2024-11-05,Customer 046,East,Miami,Headphones,Technology,Accessories,9,0.1,972.0,235.44
+ORD-00417,2024-04-07,Customer 164,East,New York,Office Chair,Furniture,Chairs,5,0.1,1125.0,131.27
+ORD-00418,2024-02-24,Customer 002,East,New York,Office Chair,Furniture,Chairs,4,0.2,800.0,9.6
+ORD-00419,2025-09-14,Customer 092,Central,Detroit,Laptop Pro 15,Technology,Computers,7,0.2,6720.0,1109.02
+ORD-00420,2025-10-25,Customer 107,Central,Denver,Desk Lamp,Furniture,Furnishings,4,0.2,192.0,41.9
+ORD-00421,2025-02-09,Customer 140,West,San Francisco,Monitor 24 inch,Technology,Computers,3,0.1,594.0,121.43
+ORD-00422,2024-03-09,Customer 013,West,Seattle,Mechanical Keyboard,Technology,Accessories,9,0.15,688.5,45.75
+ORD-00423,2024-11-07,Customer 013,West,Phoenix,Printer,Technology,Machines,8,0.1,2160.0,572.11
+ORD-00424,2024-10-15,Customer 118,Central,Detroit,Monitor 24 inch,Technology,Computers,1,0.2,176.0,27.87
+ORD-00425,2025-07-01,Customer 120,Central,Denver,Wireless Mouse,Technology,Accessories,7,0.1,220.5,24.03
+ORD-00426,2024-05-27,Customer 117,West,Seattle,Wireless Mouse,Technology,Accessories,9,0.3,220.5,25.35
+ORD-00427,2025-04-11,Customer 067,West,San Francisco,Printer,Technology,Machines,8,0.2,1920.0,59.81
+ORD-00428,2024-08-31,Customer 066,West,Seattle,Notebook Pack,Office Supplies,Paper,8,0.15,102.0,26.8
+ORD-00429,2025-05-05,Customer 185,South,Nashville,Mechanical Keyboard,Technology,Accessories,6,0.05,513.0,26.99
+ORD-00430,2025-05-21,Customer 199,East,Miami,Headphones,Technology,Accessories,4,0.0,480.0,59.75
+ORD-00431,2024-12-30,Customer 125,Central,Dallas,Pen Set,Office Supplies,Art Supplies,8,0.2,76.8,5.76
+ORD-00432,2025-04-26,Customer 130,Central,Dallas,Notebook Pack,Office Supplies,Paper,3,0.0,45.0,12.37
+ORD-00433,2024-07-19,Customer 113,East,Philadelphia,Pen Set,Office Supplies,Art Supplies,9,0.2,86.4,18.12
+ORD-00434,2024-06-02,Customer 033,West,Phoenix,Pen Set,Office Supplies,Art Supplies,2,0.1,21.6,3.05
+ORD-00435,2025-03-25,Customer 018,West,Seattle,Notebook Pack,Office Supplies,Paper,2,0.1,27.0,5.34
+ORD-00436,2025-05-15,Customer 064,Central,Dallas,Laptop Pro 15,Technology,Computers,7,0.2,6720.0,1073.09
+ORD-00437,2024-03-13,Customer 044,Central,Detroit,Office Chair,Furniture,Chairs,10,0.1,2250.0,528.01
+ORD-00438,2025-12-13,Customer 102,Central,Dallas,Pen Set,Office Supplies,Art Supplies,4,0.1,43.2,2.35
+ORD-00439,2024-10-22,Customer 141,East,Boston,Notebook Pack,Office Supplies,Paper,10,0.1,135.0,20.81
+ORD-00440,2024-01-17,Customer 092,West,Seattle,Notebook Pack,Office Supplies,Paper,8,0.05,114.0,28.69
+ORD-00441,2025-10-02,Customer 189,South,Nashville,File Cabinet,Furniture,Storage,9,0.15,1377.0,68.31
+ORD-00442,2024-08-04,Customer 154,Central,Denver,Monitor 24 inch,Technology,Computers,7,0.05,1463.0,157.53
+ORD-00443,2024-03-01,Customer 187,East,New York,Standing Desk,Furniture,Tables,5,0.2,1800.0,142.41
+ORD-00444,2025-09-07,Customer 053,South,Houston,Laptop Pro 15,Technology,Computers,8,0.2,7680.0,1560.77
+ORD-00445,2024-02-11,Customer 147,Central,Denver,Desk Lamp,Furniture,Furnishings,4,0.05,228.0,51.42
+ORD-00446,2024-01-25,Customer 179,Central,Chicago,Standing Desk,Furniture,Tables,2,0.15,765.0,96.99
+ORD-00447,2024-02-08,Customer 064,Central,Detroit,Monitor 24 inch,Technology,Computers,6,0.1,1188.0,207.15
+ORD-00448,2024-05-10,Customer 186,South,Houston,Monitor 24 inch,Technology,Computers,9,0.05,1881.0,114.65
+ORD-00449,2025-05-12,Customer 102,Central,Denver,Monitor 24 inch,Technology,Computers,1,0.3,154.0,39.89
+ORD-00450,2024-08-16,Customer 111,West,Seattle,Standing Desk,Furniture,Tables,10,0.0,4500.0,952.1
+ORD-00451,2024-04-17,Customer 035,East,Philadelphia,Printer,Technology,Machines,7,0.05,1995.0,389.56
+ORD-00452,2024-06-20,Customer 043,South,Atlanta,Office Chair,Furniture,Chairs,10,0.1,2250.0,334.76
+ORD-00453,2025-03-10,Customer 130,West,Seattle,Notebook Pack,Office Supplies,Paper,9,0.1,121.5,27.83
+ORD-00454,2025-04-22,Customer 069,East,Miami,Office Chair,Furniture,Chairs,10,0.1,2250.0,546.73
+ORD-00455,2024-04-11,Customer 189,East,Boston,Mechanical Keyboard,Technology,Accessories,9,0.15,688.5,179.97
+ORD-00456,2025-06-07,Customer 085,East,Miami,Printer,Technology,Machines,10,0.1,2700.0,86.94
+ORD-00457,2024-10-01,Customer 131,Central,Chicago,Desk Lamp,Furniture,Furnishings,3,0.1,162.0,24.39
+ORD-00458,2025-09-04,Customer 090,South,Atlanta,Office Chair,Furniture,Chairs,5,0.0,1250.0,286.04
+ORD-00459,2024-02-13,Customer 005,West,Phoenix,Wireless Mouse,Technology,Accessories,8,0.05,266.0,18.12
+ORD-00460,2024-01-17,Customer 144,West,Los Angeles,Monitor 24 inch,Technology,Computers,8,0.0,1760.0,350.98
+ORD-00461,2024-11-25,Customer 013,West,Seattle,Pen Set,Office Supplies,Art Supplies,4,0.05,45.6,6.91
+ORD-00462,2025-07-22,Customer 066,South,Atlanta,Mechanical Keyboard,Technology,Accessories,1,0.1,81.0,15.16
+ORD-00463,2025-05-11,Customer 062,Central,Dallas,Laptop Pro 15,Technology,Computers,1,0.0,1200.0,186.39
+ORD-00464,2024-01-12,Customer 200,East,Philadelphia,Desk Lamp,Furniture,Furnishings,4,0.05,228.0,22.55
+ORD-00465,2024-11-13,Customer 021,South,Nashville,Mechanical Keyboard,Technology,Accessories,6,0.0,540.0,61.32
+ORD-00466,2025-08-14,Customer 192,South,Atlanta,Monitor 24 inch,Technology,Computers,8,0.2,1408.0,259.75
+ORD-00467,2024-08-03,Customer 031,South,Houston,Pen Set,Office Supplies,Art Supplies,6,0.2,57.6,9.31
+ORD-00468,2024-12-04,Customer 015,South,Atlanta,Printer,Technology,Machines,9,0.1,2430.0,466.85
+ORD-00469,2025-10-22,Customer 080,West,San Francisco,Pen Set,Office Supplies,Art Supplies,9,0.2,86.4,20.56
+ORD-00470,2024-03-21,Customer 086,Central,Chicago,Standing Desk,Furniture,Tables,2,0.15,765.0,196.66
+ORD-00471,2025-12-27,Customer 080,East,New York,Pen Set,Office Supplies,Art Supplies,10,0.1,108.0,18.21
+ORD-00472,2025-04-29,Customer 014,South,Charlotte,Standing Desk,Furniture,Tables,1,0.0,450.0,134.81
+ORD-00473,2025-01-08,Customer 091,Central,Chicago,Printer,Technology,Machines,2,0.15,510.0,52.3
+ORD-00474,2025-12-10,Customer 049,Central,Denver,Headphones,Technology,Accessories,5,0.15,510.0,86.51
+ORD-00475,2024-07-18,Customer 133,Central,Denver,Monitor 24 inch,Technology,Computers,4,0.1,792.0,194.87
+ORD-00476,2025-06-20,Customer 027,West,Los Angeles,Standing Desk,Furniture,Tables,4,0.15,1530.0,301.41
+ORD-00477,2025-04-10,Customer 117,East,New York,Laptop Pro 15,Technology,Computers,9,0.1,9720.0,1875.98
+ORD-00478,2024-03-29,Customer 180,South,Houston,Pen Set,Office Supplies,Art Supplies,8,0.15,81.6,8.85
+ORD-00479,2024-09-24,Customer 125,South,Houston,Pen Set,Office Supplies,Art Supplies,6,0.2,57.6,4.13
+ORD-00480,2025-10-16,Customer 082,West,San Francisco,Laptop Pro 15,Technology,Computers,1,0.05,1140.0,288.32
+ORD-00481,2025-07-24,Customer 148,West,Los Angeles,Wireless Mouse,Technology,Accessories,2,0.15,59.5,14.1
+ORD-00482,2025-05-03,Customer 193,West,Los Angeles,Notebook Pack,Office Supplies,Paper,6,0.1,81.0,7.66
+ORD-00483,2025-06-21,Customer 105,Central,Detroit,Headphones,Technology,Accessories,2,0.15,204.0,10.18
+ORD-00484,2024-02-16,Customer 192,South,Charlotte,Desk Lamp,Furniture,Furnishings,10,0.15,510.0,63.39
+ORD-00485,2024-10-14,Customer 024,West,Los Angeles,Standing Desk,Furniture,Tables,5,0.0,2250.0,193.64
+ORD-00486,2024-01-16,Customer 016,East,Miami,Laptop Pro 15,Technology,Computers,5,0.1,5400.0,1199.32
+ORD-00487,2025-12-11,Customer 144,South,Charlotte,Printer,Technology,Machines,6,0.0,1800.0,348.27
+ORD-00488,2025-02-04,Customer 079,Central,Chicago,Standing Desk,Furniture,Tables,6,0.15,2295.0,284.96
+ORD-00489,2024-03-26,Customer 141,East,New York,Notebook Pack,Office Supplies,Paper,6,0.1,81.0,22.58
+ORD-00490,2024-09-06,Customer 041,Central,Denver,Printer,Technology,Machines,2,0.15,510.0,52.26
+ORD-00491,2025-01-25,Customer 039,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,10,0.0,900.0,250.94
+ORD-00492,2024-11-30,Customer 161,East,Boston,Monitor 24 inch,Technology,Computers,3,0.1,594.0,29.38
+ORD-00493,2025-09-20,Customer 127,Central,Chicago,Pen Set,Office Supplies,Art Supplies,6,0.05,68.4,5.14
+ORD-00494,2025-06-02,Customer 117,Central,Dallas,Mechanical Keyboard,Technology,Accessories,8,0.2,576.0,133.97
+ORD-00495,2024-05-16,Customer 188,South,Atlanta,Standing Desk,Furniture,Tables,1,0.2,360.0,22.28
+ORD-00496,2025-11-18,Customer 036,Central,Dallas,Notebook Pack,Office Supplies,Paper,1,0.3,10.5,0.51
+ORD-00497,2025-05-12,Customer 083,Central,Dallas,Headphones,Technology,Accessories,2,0.15,204.0,46.63
+ORD-00498,2025-12-27,Customer 107,West,San Francisco,Monitor 24 inch,Technology,Computers,6,0.15,1122.0,209.71
+ORD-00499,2025-04-21,Customer 164,East,Miami,Standing Desk,Furniture,Tables,9,0.0,4050.0,290.37
+ORD-00500,2025-08-16,Customer 178,West,San Francisco,Laptop Pro 15,Technology,Computers,4,0.05,4560.0,326.4
+ORD-00501,2024-08-10,Customer 021,West,San Francisco,Office Chair,Furniture,Chairs,3,0.1,675.0,62.92
+ORD-00502,2025-01-06,Customer 039,Central,Denver,Standing Desk,Furniture,Tables,8,0.15,3060.0,165.96
+ORD-00503,2025-02-05,Customer 080,South,Atlanta,Monitor 24 inch,Technology,Computers,10,0.2,1760.0,265.06
+ORD-00504,2025-03-18,Customer 049,West,Seattle,Pen Set,Office Supplies,Art Supplies,9,0.0,108.0,9.82
+ORD-00505,2025-05-04,Customer 142,East,Boston,Pen Set,Office Supplies,Art Supplies,5,0.2,48.0,10.83
+ORD-00506,2025-09-06,Customer 186,South,Charlotte,Standing Desk,Furniture,Tables,9,0.15,3442.5,227.06
+ORD-00507,2024-09-29,Customer 041,West,Seattle,Printer,Technology,Machines,2,0.1,540.0,114.71
+ORD-00508,2025-06-09,Customer 132,Central,Detroit,Office Chair,Furniture,Chairs,3,0.0,750.0,155.74
+ORD-00509,2024-06-07,Customer 012,Central,Denver,Laptop Pro 15,Technology,Computers,7,0.0,8400.0,1071.78
+ORD-00510,2024-05-31,Customer 032,Central,Dallas,Standing Desk,Furniture,Tables,7,0.1,2835.0,767.77
+ORD-00511,2025-09-11,Customer 106,West,Los Angeles,Printer,Technology,Machines,6,0.15,1530.0,321.11
+ORD-00512,2024-07-06,Customer 146,East,Miami,Pen Set,Office Supplies,Art Supplies,6,0.0,72.0,8.42
+ORD-00513,2024-04-07,Customer 114,Central,Chicago,Pen Set,Office Supplies,Art Supplies,2,0.1,21.6,4.62
+ORD-00514,2024-05-10,Customer 170,Central,Detroit,Notebook Pack,Office Supplies,Paper,10,0.2,120.0,2.19
+ORD-00515,2024-06-19,Customer 185,West,San Francisco,Standing Desk,Furniture,Tables,6,0.2,2160.0,19.4
+ORD-00516,2024-07-01,Customer 014,Central,Denver,Office Chair,Furniture,Chairs,4,0.2,800.0,185.22
+ORD-00517,2024-12-29,Customer 064,West,San Francisco,Wireless Mouse,Technology,Accessories,3,0.05,99.75,4.92
+ORD-00518,2024-02-08,Customer 020,Central,Dallas,Office Chair,Furniture,Chairs,2,0.05,475.0,112.78
+ORD-00519,2025-06-10,Customer 196,West,San Francisco,Pen Set,Office Supplies,Art Supplies,1,0.15,10.2,1.15
+ORD-00520,2025-05-11,Customer 037,South,Nashville,Pen Set,Office Supplies,Art Supplies,5,0.1,54.0,2.25
+ORD-00521,2025-05-30,Customer 118,East,New York,Mechanical Keyboard,Technology,Accessories,2,0.0,180.0,53.48
+ORD-00522,2024-12-14,Customer 032,East,Boston,Pen Set,Office Supplies,Art Supplies,2,0.05,22.8,5.06
+ORD-00523,2025-01-31,Customer 029,West,San Francisco,Laptop Pro 15,Technology,Computers,7,0.1,7560.0,1773.05
+ORD-00524,2025-12-22,Customer 137,East,Boston,Desk Lamp,Furniture,Furnishings,8,0.05,456.0,53.94
+ORD-00525,2024-06-09,Customer 068,South,Houston,Standing Desk,Furniture,Tables,10,0.05,4275.0,628.25
+ORD-00526,2024-01-16,Customer 163,South,Nashville,Office Chair,Furniture,Chairs,8,0.05,1900.0,468.72
+ORD-00527,2025-05-07,Customer 041,East,New York,Desk Lamp,Furniture,Furnishings,4,0.0,240.0,51.48
+ORD-00528,2025-03-01,Customer 130,East,Philadelphia,Printer,Technology,Machines,1,0.1,270.0,25.19
+ORD-00529,2024-04-17,Customer 058,Central,Chicago,Wireless Mouse,Technology,Accessories,7,0.1,220.5,8.93
+ORD-00530,2025-03-25,Customer 171,South,Nashville,Laptop Pro 15,Technology,Computers,1,0.15,1020.0,98.91
+ORD-00531,2024-11-06,Customer 071,Central,Dallas,Monitor 24 inch,Technology,Computers,4,0.0,880.0,72.12
+ORD-00532,2024-06-18,Customer 141,East,Philadelphia,File Cabinet,Furniture,Storage,8,0.05,1368.0,62.47
+ORD-00533,2025-06-29,Customer 053,East,Miami,Office Chair,Furniture,Chairs,2,0.1,450.0,52.4
+ORD-00534,2025-02-17,Customer 042,Central,Chicago,Desk Lamp,Furniture,Furnishings,6,0.1,324.0,73.07
+ORD-00535,2024-09-07,Customer 103,West,Seattle,Monitor 24 inch,Technology,Computers,6,0.1,1188.0,313.27
+ORD-00536,2024-05-20,Customer 104,Central,Detroit,Wireless Mouse,Technology,Accessories,9,0.05,299.25,13.21
+ORD-00537,2024-09-30,Customer 187,East,New York,Mechanical Keyboard,Technology,Accessories,5,0.2,360.0,45.06
+ORD-00538,2025-02-19,Customer 124,Central,Chicago,Monitor 24 inch,Technology,Computers,10,0.05,2090.0,395.99
+ORD-00539,2025-08-30,Customer 073,West,Seattle,Laptop Pro 15,Technology,Computers,4,0.1,4320.0,303.06
+ORD-00540,2024-02-08,Customer 005,Central,Denver,Laptop Pro 15,Technology,Computers,5,0.15,5100.0,612.65
+ORD-00541,2024-01-29,Customer 155,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,10,0.1,810.0,24.57
+ORD-00542,2025-04-21,Customer 083,Central,Dallas,File Cabinet,Furniture,Storage,5,0.05,855.0,149.12
+ORD-00543,2024-11-13,Customer 188,West,Seattle,Standing Desk,Furniture,Tables,8,0.1,3240.0,675.38
+ORD-00544,2024-09-01,Customer 097,Central,Denver,Monitor 24 inch,Technology,Computers,10,0.15,1870.0,117.36
+ORD-00545,2025-11-27,Customer 096,Central,Dallas,Mechanical Keyboard,Technology,Accessories,8,0.05,684.0,64.8
+ORD-00546,2024-09-28,Customer 117,Central,Detroit,Laptop Pro 15,Technology,Computers,2,0.0,2400.0,617.96
+ORD-00547,2025-03-15,Customer 013,Central,Dallas,Laptop Pro 15,Technology,Computers,7,0.05,7980.0,363.31
+ORD-00548,2024-08-26,Customer 018,Central,Chicago,Desk Lamp,Furniture,Furnishings,8,0.2,384.0,19.09
+ORD-00549,2025-01-11,Customer 039,South,Nashville,Pen Set,Office Supplies,Art Supplies,6,0.0,72.0,12.73
+ORD-00550,2024-09-22,Customer 166,West,Los Angeles,File Cabinet,Furniture,Storage,5,0.3,630.0,17.37
+ORD-00551,2024-12-24,Customer 166,South,Houston,Monitor 24 inch,Technology,Computers,9,0.1,1782.0,45.14
+ORD-00552,2024-12-05,Customer 072,East,New York,Monitor 24 inch,Technology,Computers,3,0.3,462.0,77.88
+ORD-00553,2025-01-23,Customer 157,West,San Francisco,Wireless Mouse,Technology,Accessories,10,0.2,280.0,14.28
+ORD-00554,2025-07-30,Customer 006,West,San Francisco,Mechanical Keyboard,Technology,Accessories,4,0.1,324.0,44.82
+ORD-00555,2025-11-19,Customer 022,East,Boston,Wireless Mouse,Technology,Accessories,9,0.0,315.0,86.52
+ORD-00556,2024-01-03,Customer 178,Central,Detroit,Mechanical Keyboard,Technology,Accessories,6,0.0,540.0,152.54
+ORD-00557,2025-03-04,Customer 183,Central,Dallas,Printer,Technology,Machines,8,0.0,2400.0,252.28
+ORD-00558,2024-05-21,Customer 153,Central,Dallas,Laptop Pro 15,Technology,Computers,7,0.15,7140.0,1713.64
+ORD-00559,2025-01-10,Customer 035,East,Boston,Pen Set,Office Supplies,Art Supplies,2,0.05,22.8,3.95
+ORD-00560,2025-10-31,Customer 187,East,Miami,Desk Lamp,Furniture,Furnishings,3,0.05,171.0,35.57
+ORD-00561,2024-11-19,Customer 147,West,Los Angeles,Pen Set,Office Supplies,Art Supplies,1,0.1,10.8,0.47
+ORD-00562,2024-05-25,Customer 133,East,Miami,Pen Set,Office Supplies,Art Supplies,9,0.2,86.4,22.17
+ORD-00563,2024-10-19,Customer 197,East,Miami,Pen Set,Office Supplies,Art Supplies,7,0.0,84.0,24.63
+ORD-00564,2025-10-26,Customer 012,West,Los Angeles,Wireless Mouse,Technology,Accessories,1,0.0,35.0,2.44
+ORD-00565,2025-03-07,Customer 176,West,Los Angeles,Mechanical Keyboard,Technology,Accessories,3,0.0,270.0,28.4
+ORD-00566,2025-12-05,Customer 058,Central,Denver,Headphones,Technology,Accessories,4,0.2,384.0,27.29
+ORD-00567,2025-08-07,Customer 143,Central,Dallas,Printer,Technology,Machines,4,0.1,1080.0,147.88
+ORD-00568,2025-02-02,Customer 074,South,Charlotte,Office Chair,Furniture,Chairs,5,0.05,1187.5,73.78
+ORD-00569,2024-12-09,Customer 002,South,Charlotte,Pen Set,Office Supplies,Art Supplies,3,0.0,36.0,4.22
+ORD-00570,2024-05-19,Customer 115,Central,Denver,Standing Desk,Furniture,Tables,3,0.05,1282.5,172.79
+ORD-00571,2024-07-05,Customer 078,East,Boston,Wireless Mouse,Technology,Accessories,1,0.0,35.0,8.24
+ORD-00572,2024-03-01,Customer 067,Central,Chicago,File Cabinet,Furniture,Storage,7,0.2,1008.0,144.47
+ORD-00573,2025-01-14,Customer 087,Central,Dallas,Desk Lamp,Furniture,Furnishings,10,0.15,510.0,32.72
+ORD-00574,2025-12-10,Customer 106,West,Seattle,Office Chair,Furniture,Chairs,1,0.1,225.0,13.91
+ORD-00575,2025-03-15,Customer 100,East,Miami,Headphones,Technology,Accessories,2,0.2,192.0,3.18
+ORD-00576,2024-11-14,Customer 168,South,Charlotte,Standing Desk,Furniture,Tables,4,0.0,1800.0,243.66
+ORD-00577,2024-10-28,Customer 194,East,Philadelphia,Headphones,Technology,Accessories,4,0.15,408.0,22.45
+ORD-00578,2024-12-09,Customer 069,Central,Dallas,Office Chair,Furniture,Chairs,5,0.2,1000.0,54.67
+ORD-00579,2024-01-11,Customer 091,Central,Denver,Pen Set,Office Supplies,Art Supplies,2,0.05,22.8,1.73
+ORD-00580,2024-03-02,Customer 167,West,Los Angeles,Standing Desk,Furniture,Tables,4,0.15,1530.0,299.35
+ORD-00581,2024-08-13,Customer 188,East,Miami,Headphones,Technology,Accessories,1,0.05,114.0,6.2
+ORD-00582,2024-06-01,Customer 105,East,Boston,Desk Lamp,Furniture,Furnishings,2,0.05,114.0,5.47
+ORD-00583,2025-12-11,Customer 021,West,Los Angeles,Mechanical Keyboard,Technology,Accessories,1,0.0,90.0,12.19
+ORD-00584,2025-07-17,Customer 093,West,Los Angeles,Laptop Pro 15,Technology,Computers,10,0.1,10800.0,2138.11
+ORD-00585,2025-07-24,Customer 025,South,Nashville,Mechanical Keyboard,Technology,Accessories,10,0.15,765.0,101.07
+ORD-00586,2025-08-06,Customer 169,West,San Francisco,Office Chair,Furniture,Chairs,4,0.2,800.0,27.95
+ORD-00587,2025-10-21,Customer 005,East,Philadelphia,Wireless Mouse,Technology,Accessories,4,0.1,126.0,30.59
+ORD-00588,2025-07-28,Customer 057,East,New York,Laptop Pro 15,Technology,Computers,7,0.2,6720.0,1644.16
+ORD-00589,2024-11-05,Customer 022,South,Atlanta,Printer,Technology,Machines,10,0.2,2400.0,227.98
+ORD-00590,2024-08-30,Customer 131,West,San Francisco,Desk Lamp,Furniture,Furnishings,9,0.0,540.0,111.01
+ORD-00591,2025-05-07,Customer 104,East,New York,Printer,Technology,Machines,9,0.1,2430.0,546.89
+ORD-00592,2024-12-31,Customer 016,South,Houston,Standing Desk,Furniture,Tables,5,0.0,2250.0,162.83
+ORD-00593,2024-11-25,Customer 039,South,Atlanta,Monitor 24 inch,Technology,Computers,10,0.15,1870.0,451.35
+ORD-00594,2024-04-16,Customer 112,West,San Francisco,Laptop Pro 15,Technology,Computers,1,0.2,960.0,232.56
+ORD-00595,2024-08-13,Customer 128,South,Houston,Printer,Technology,Machines,1,0.0,300.0,61.21
+ORD-00596,2024-08-05,Customer 015,East,Miami,Printer,Technology,Machines,6,0.15,1530.0,106.26
+ORD-00597,2025-05-20,Customer 169,East,Boston,Headphones,Technology,Accessories,2,0.1,216.0,45.52
+ORD-00598,2024-09-15,Customer 007,West,San Francisco,Mechanical Keyboard,Technology,Accessories,8,0.1,648.0,92.9
+ORD-00599,2025-05-31,Customer 016,West,Seattle,Headphones,Technology,Accessories,9,0.05,1026.0,160.42
+ORD-00600,2024-02-23,Customer 151,Central,Chicago,Laptop Pro 15,Technology,Computers,4,0.05,4560.0,1144.69
+ORD-00601,2024-02-16,Customer 153,East,New York,Laptop Pro 15,Technology,Computers,5,0.0,6000.0,587.51
+ORD-00602,2025-12-27,Customer 186,East,Philadelphia,Office Chair,Furniture,Chairs,8,0.0,2000.0,367.84
+ORD-00603,2025-11-19,Customer 181,Central,Denver,Headphones,Technology,Accessories,3,0.0,360.0,62.37
+ORD-00604,2025-06-04,Customer 190,Central,Denver,Notebook Pack,Office Supplies,Paper,5,0.1,67.5,15.59
+ORD-00605,2024-04-08,Customer 073,West,San Francisco,File Cabinet,Furniture,Storage,3,0.0,540.0,72.0
+ORD-00606,2024-01-20,Customer 019,Central,Chicago,Mechanical Keyboard,Technology,Accessories,10,0.2,720.0,35.92
+ORD-00607,2025-07-26,Customer 034,West,Los Angeles,Laptop Pro 15,Technology,Computers,3,0.1,3240.0,391.52
+ORD-00608,2025-05-04,Customer 088,Central,Dallas,Office Chair,Furniture,Chairs,3,0.15,637.5,166.31
+ORD-00609,2025-02-22,Customer 189,Central,Dallas,Monitor 24 inch,Technology,Computers,7,0.1,1386.0,204.42
+ORD-00610,2025-11-20,Customer 007,South,Nashville,Headphones,Technology,Accessories,7,0.1,756.0,81.03
+ORD-00611,2024-03-02,Customer 012,West,Phoenix,Mechanical Keyboard,Technology,Accessories,7,0.2,504.0,35.79
+ORD-00612,2024-05-24,Customer 017,West,Seattle,Monitor 24 inch,Technology,Computers,10,0.0,2200.0,211.44
+ORD-00613,2024-08-03,Customer 148,East,Philadelphia,Headphones,Technology,Accessories,8,0.05,912.0,206.84
+ORD-00614,2024-01-03,Customer 061,West,Los Angeles,Printer,Technology,Machines,5,0.15,1275.0,96.95
+ORD-00615,2024-06-08,Customer 055,West,Seattle,Monitor 24 inch,Technology,Computers,5,0.0,1100.0,210.03
+ORD-00616,2024-04-29,Customer 175,South,Houston,Office Chair,Furniture,Chairs,4,0.0,1000.0,63.07
+ORD-00617,2024-03-29,Customer 182,West,San Francisco,Mechanical Keyboard,Technology,Accessories,7,0.05,598.5,48.26
+ORD-00618,2024-11-24,Customer 059,West,Seattle,Pen Set,Office Supplies,Art Supplies,10,0.0,120.0,33.18
+ORD-00619,2025-08-02,Customer 142,Central,Chicago,Standing Desk,Furniture,Tables,4,0.1,1620.0,261.16
+ORD-00620,2024-12-22,Customer 024,East,Miami,Standing Desk,Furniture,Tables,2,0.0,900.0,257.35
+ORD-00621,2025-09-01,Customer 187,Central,Chicago,Mechanical Keyboard,Technology,Accessories,4,0.2,288.0,67.27
+ORD-00622,2024-09-23,Customer 037,West,San Francisco,Monitor 24 inch,Technology,Computers,8,0.15,1496.0,278.09
+ORD-00623,2025-09-08,Customer 072,East,Miami,Headphones,Technology,Accessories,9,0.15,918.0,69.82
+ORD-00624,2024-11-18,Customer 158,West,Seattle,Office Chair,Furniture,Chairs,3,0.1,675.0,46.11
+ORD-00625,2025-09-26,Customer 011,West,Seattle,File Cabinet,Furniture,Storage,7,0.2,1008.0,192.76
+ORD-00626,2025-06-24,Customer 087,South,Nashville,Standing Desk,Furniture,Tables,9,0.0,4050.0,319.1
+ORD-00627,2025-10-10,Customer 101,West,Seattle,Office Chair,Furniture,Chairs,4,0.2,800.0,28.94
+ORD-00628,2024-07-13,Customer 154,East,Philadelphia,Standing Desk,Furniture,Tables,10,0.15,3825.0,344.63
+ORD-00629,2024-11-27,Customer 132,East,Miami,Printer,Technology,Machines,3,0.15,765.0,157.32
+ORD-00630,2024-06-18,Customer 090,East,Philadelphia,Headphones,Technology,Accessories,5,0.1,540.0,87.17
+ORD-00631,2025-06-04,Customer 123,South,Houston,Printer,Technology,Machines,1,0.0,300.0,70.53
+ORD-00632,2025-04-07,Customer 183,West,San Francisco,Standing Desk,Furniture,Tables,3,0.1,1215.0,76.7
+ORD-00633,2024-02-09,Customer 137,Central,Dallas,Pen Set,Office Supplies,Art Supplies,8,0.15,81.6,20.38
+ORD-00634,2025-06-20,Customer 067,South,Nashville,Pen Set,Office Supplies,Art Supplies,8,0.0,96.0,6.01
+ORD-00635,2024-09-17,Customer 075,Central,Detroit,Printer,Technology,Machines,4,0.15,1020.0,15.55
+ORD-00636,2025-01-29,Customer 015,South,Charlotte,Pen Set,Office Supplies,Art Supplies,2,0.0,24.0,2.02
+ORD-00637,2024-08-13,Customer 116,West,Phoenix,Standing Desk,Furniture,Tables,8,0.0,3600.0,451.06
+ORD-00638,2024-05-03,Customer 069,East,New York,Mechanical Keyboard,Technology,Accessories,8,0.0,720.0,81.84
+ORD-00639,2024-02-07,Customer 121,West,Los Angeles,Printer,Technology,Machines,10,0.0,3000.0,889.93
+ORD-00640,2024-11-23,Customer 146,Central,Dallas,File Cabinet,Furniture,Storage,4,0.1,648.0,24.34
+ORD-00641,2024-09-07,Customer 081,South,Nashville,File Cabinet,Furniture,Storage,3,0.0,540.0,139.92
+ORD-00642,2024-06-24,Customer 067,West,San Francisco,Wireless Mouse,Technology,Accessories,2,0.3,49.0,9.69
+ORD-00643,2025-08-24,Customer 002,Central,Dallas,Monitor 24 inch,Technology,Computers,9,0.1,1782.0,370.78
+ORD-00644,2025-03-29,Customer 135,West,Phoenix,Headphones,Technology,Accessories,1,0.0,120.0,9.3
+ORD-00645,2024-02-06,Customer 160,Central,Dallas,Pen Set,Office Supplies,Art Supplies,7,0.15,71.4,15.77
+ORD-00646,2024-11-11,Customer 027,East,Boston,Pen Set,Office Supplies,Art Supplies,5,0.2,48.0,1.51
+ORD-00647,2025-11-18,Customer 102,South,Nashville,Monitor 24 inch,Technology,Computers,8,0.15,1496.0,292.51
+ORD-00648,2025-08-15,Customer 024,Central,Denver,Laptop Pro 15,Technology,Computers,4,0.0,4800.0,532.13
+ORD-00649,2024-04-23,Customer 107,East,New York,Notebook Pack,Office Supplies,Paper,7,0.2,84.0,1.09
+ORD-00650,2024-02-09,Customer 162,West,Seattle,Printer,Technology,Machines,5,0.15,1275.0,198.36
+ORD-00651,2024-10-27,Customer 093,West,Phoenix,Desk Lamp,Furniture,Furnishings,5,0.0,300.0,84.5
+ORD-00652,2024-08-11,Customer 024,West,San Francisco,Pen Set,Office Supplies,Art Supplies,9,0.0,108.0,23.81
+ORD-00653,2024-11-13,Customer 200,West,Los Angeles,Headphones,Technology,Accessories,9,0.1,972.0,75.42
+ORD-00654,2024-12-14,Customer 049,South,Atlanta,Wireless Mouse,Technology,Accessories,9,0.0,315.0,36.85
+ORD-00655,2024-04-24,Customer 175,Central,Denver,File Cabinet,Furniture,Storage,6,0.2,864.0,-4.49
+ORD-00656,2025-11-28,Customer 127,East,Philadelphia,Pen Set,Office Supplies,Art Supplies,6,0.05,68.4,9.34
+ORD-00657,2024-11-18,Customer 053,West,Seattle,Wireless Mouse,Technology,Accessories,5,0.2,140.0,1.55
+ORD-00658,2025-07-21,Customer 108,South,Houston,Standing Desk,Furniture,Tables,9,0.1,3645.0,448.68
+ORD-00659,2024-02-09,Customer 197,Central,Detroit,Standing Desk,Furniture,Tables,10,0.0,4500.0,848.36
+ORD-00660,2024-02-09,Customer 148,West,San Francisco,Notebook Pack,Office Supplies,Paper,8,0.0,120.0,10.77
+ORD-00661,2024-10-15,Customer 067,Central,Detroit,Mechanical Keyboard,Technology,Accessories,7,0.1,567.0,68.62
+ORD-00662,2024-09-18,Customer 110,East,Philadelphia,Desk Lamp,Furniture,Furnishings,7,0.15,357.0,22.46
+ORD-00663,2024-08-03,Customer 048,West,Los Angeles,Laptop Pro 15,Technology,Computers,6,0.15,6120.0,810.56
+ORD-00664,2024-05-26,Customer 025,East,New York,Notebook Pack,Office Supplies,Paper,5,0.05,71.25,15.96
+ORD-00665,2024-12-01,Customer 039,East,Philadelphia,Office Chair,Furniture,Chairs,4,0.0,1000.0,93.49
+ORD-00666,2024-06-16,Customer 074,West,Phoenix,Laptop Pro 15,Technology,Computers,3,0.0,3600.0,540.3
+ORD-00667,2024-04-01,Customer 028,South,Charlotte,Printer,Technology,Machines,3,0.15,765.0,129.68
+ORD-00668,2024-12-18,Customer 138,South,Atlanta,Headphones,Technology,Accessories,6,0.0,720.0,121.14
+ORD-00669,2025-07-24,Customer 105,Central,Chicago,Office Chair,Furniture,Chairs,4,0.1,900.0,119.64
+ORD-00670,2025-07-24,Customer 054,East,Miami,Office Chair,Furniture,Chairs,6,0.1,1350.0,333.94
+ORD-00671,2025-11-11,Customer 123,East,Miami,Notebook Pack,Office Supplies,Paper,3,0.2,36.0,2.56
+ORD-00672,2024-12-28,Customer 093,Central,Dallas,Monitor 24 inch,Technology,Computers,4,0.05,836.0,146.27
+ORD-00673,2025-07-10,Customer 200,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,9,0.0,810.0,92.27
+ORD-00674,2024-12-10,Customer 006,West,Seattle,Monitor 24 inch,Technology,Computers,5,0.15,935.0,49.3
+ORD-00675,2025-11-23,Customer 155,East,Philadelphia,Notebook Pack,Office Supplies,Paper,7,0.1,94.5,4.35
+ORD-00676,2024-06-18,Customer 040,South,Houston,Printer,Technology,Machines,10,0.05,2850.0,225.5
+ORD-00677,2024-12-21,Customer 057,East,Miami,File Cabinet,Furniture,Storage,2,0.2,288.0,10.41
+ORD-00678,2024-07-09,Customer 163,West,Seattle,Pen Set,Office Supplies,Art Supplies,5,0.2,48.0,11.29
+ORD-00679,2025-10-28,Customer 084,Central,Dallas,Pen Set,Office Supplies,Art Supplies,9,0.0,108.0,24.26
+ORD-00680,2025-02-25,Customer 183,West,San Francisco,Mechanical Keyboard,Technology,Accessories,3,0.0,270.0,60.9
+ORD-00681,2025-11-30,Customer 139,West,San Francisco,Printer,Technology,Machines,9,0.1,2430.0,523.08
+ORD-00682,2024-01-07,Customer 049,West,Seattle,Mechanical Keyboard,Technology,Accessories,6,0.15,459.0,25.1
+ORD-00683,2024-05-12,Customer 092,East,New York,Wireless Mouse,Technology,Accessories,4,0.0,140.0,19.86
+ORD-00684,2025-07-10,Customer 127,Central,Detroit,Monitor 24 inch,Technology,Computers,7,0.15,1309.0,138.47
+ORD-00685,2024-01-31,Customer 118,East,Miami,Pen Set,Office Supplies,Art Supplies,8,0.1,86.4,8.68
+ORD-00686,2025-06-18,Customer 113,West,Phoenix,Office Chair,Furniture,Chairs,6,0.0,1500.0,346.33
+ORD-00687,2025-03-01,Customer 197,South,Atlanta,Monitor 24 inch,Technology,Computers,5,0.15,935.0,17.9
+ORD-00688,2025-01-28,Customer 141,South,Atlanta,Desk Lamp,Furniture,Furnishings,6,0.2,288.0,42.76
+ORD-00689,2025-11-02,Customer 136,South,Houston,Headphones,Technology,Accessories,5,0.0,600.0,59.0
+ORD-00690,2024-12-28,Customer 139,West,Seattle,Printer,Technology,Machines,8,0.05,2280.0,367.11
+ORD-00691,2025-03-12,Customer 011,East,New York,Laptop Pro 15,Technology,Computers,1,0.1,1080.0,140.3
+ORD-00692,2025-10-31,Customer 056,South,Atlanta,Mechanical Keyboard,Technology,Accessories,7,0.2,504.0,31.53
+ORD-00693,2025-07-04,Customer 030,Central,Detroit,Monitor 24 inch,Technology,Computers,10,0.3,1540.0,274.6
+ORD-00694,2024-03-22,Customer 159,West,Phoenix,Headphones,Technology,Accessories,10,0.1,1080.0,193.01
+ORD-00695,2024-12-21,Customer 080,West,Phoenix,Monitor 24 inch,Technology,Computers,2,0.15,374.0,88.46
+ORD-00696,2024-09-14,Customer 058,East,Miami,Laptop Pro 15,Technology,Computers,9,0.1,9720.0,2111.67
+ORD-00697,2025-12-18,Customer 007,South,Nashville,Headphones,Technology,Accessories,1,0.1,108.0,3.8
+ORD-00698,2025-08-11,Customer 062,East,Boston,Desk Lamp,Furniture,Furnishings,10,0.05,570.0,159.8
+ORD-00699,2025-06-07,Customer 098,East,New York,Laptop Pro 15,Technology,Computers,6,0.0,7200.0,2061.03
+ORD-00700,2024-10-21,Customer 089,West,Phoenix,Notebook Pack,Office Supplies,Paper,9,0.05,128.25,20.32
+ORD-00701,2024-08-11,Customer 159,Central,Chicago,Standing Desk,Furniture,Tables,1,0.1,405.0,56.42
+ORD-00702,2025-06-08,Customer 143,South,Charlotte,Notebook Pack,Office Supplies,Paper,4,0.0,60.0,5.46
+ORD-00703,2024-02-15,Customer 170,East,Miami,Pen Set,Office Supplies,Art Supplies,4,0.2,38.4,6.88
+ORD-00704,2025-10-28,Customer 112,Central,Detroit,Monitor 24 inch,Technology,Computers,9,0.0,1980.0,434.34
+ORD-00705,2024-04-22,Customer 085,South,Charlotte,Standing Desk,Furniture,Tables,5,0.0,2250.0,439.57
+ORD-00706,2024-08-20,Customer 107,West,San Francisco,Notebook Pack,Office Supplies,Paper,5,0.1,67.5,4.2
+ORD-00707,2024-01-17,Customer 089,East,Philadelphia,Standing Desk,Furniture,Tables,6,0.15,2295.0,373.96
+ORD-00708,2024-12-25,Customer 166,East,Philadelphia,File Cabinet,Furniture,Storage,1,0.0,180.0,31.88
+ORD-00709,2024-08-10,Customer 037,Central,Denver,Monitor 24 inch,Technology,Computers,1,0.05,209.0,51.82
+ORD-00710,2025-11-30,Customer 052,Central,Detroit,Standing Desk,Furniture,Tables,9,0.3,2835.0,440.94
+ORD-00711,2025-03-23,Customer 112,Central,Dallas,Office Chair,Furniture,Chairs,3,0.05,712.5,124.51
+ORD-00712,2024-12-30,Customer 151,Central,Detroit,Mechanical Keyboard,Technology,Accessories,4,0.05,342.0,92.06
+ORD-00713,2025-11-05,Customer 123,East,Miami,Mechanical Keyboard,Technology,Accessories,1,0.2,72.0,14.39
+ORD-00714,2024-11-21,Customer 145,South,Nashville,Office Chair,Furniture,Chairs,9,0.0,2250.0,483.94
+ORD-00715,2025-04-11,Customer 166,East,Miami,Headphones,Technology,Accessories,8,0.1,864.0,117.46
+ORD-00716,2025-02-17,Customer 090,West,Phoenix,Wireless Mouse,Technology,Accessories,2,0.05,66.5,6.28
+ORD-00717,2025-03-30,Customer 145,Central,Denver,Headphones,Technology,Accessories,8,0.05,912.0,66.13
+ORD-00718,2025-08-08,Customer 140,Central,Detroit,Laptop Pro 15,Technology,Computers,7,0.05,7980.0,1831.74
+ORD-00719,2024-08-20,Customer 006,East,Philadelphia,Laptop Pro 15,Technology,Computers,6,0.0,7200.0,2139.07
+ORD-00720,2024-08-11,Customer 182,South,Charlotte,Standing Desk,Furniture,Tables,1,0.05,427.5,26.33
+ORD-00721,2025-02-15,Customer 136,South,Nashville,Notebook Pack,Office Supplies,Paper,7,0.0,105.0,25.84
+ORD-00722,2025-07-25,Customer 086,West,Phoenix,Notebook Pack,Office Supplies,Paper,10,0.15,127.5,26.68
+ORD-00723,2024-11-30,Customer 076,South,Atlanta,Mechanical Keyboard,Technology,Accessories,7,0.05,598.5,33.61
+ORD-00724,2024-08-09,Customer 133,West,Phoenix,Printer,Technology,Machines,9,0.1,2430.0,269.26
+ORD-00725,2024-02-06,Customer 182,West,Los Angeles,Headphones,Technology,Accessories,1,0.2,96.0,9.23
+ORD-00726,2024-10-04,Customer 020,West,Seattle,File Cabinet,Furniture,Storage,2,0.15,306.0,6.36
+ORD-00727,2024-07-14,Customer 162,South,Houston,Monitor 24 inch,Technology,Computers,9,0.0,1980.0,578.56
+ORD-00728,2025-04-28,Customer 123,Central,Denver,Pen Set,Office Supplies,Art Supplies,9,0.2,86.4,10.87
+ORD-00729,2024-08-29,Customer 122,West,Seattle,Desk Lamp,Furniture,Furnishings,6,0.0,360.0,56.73
+ORD-00730,2024-11-19,Customer 056,East,Boston,Notebook Pack,Office Supplies,Paper,6,0.0,90.0,8.8
+ORD-00731,2025-12-31,Customer 166,Central,Denver,Monitor 24 inch,Technology,Computers,4,0.15,748.0,126.77
+ORD-00732,2024-07-10,Customer 108,West,Phoenix,Desk Lamp,Furniture,Furnishings,4,0.1,216.0,51.21
+ORD-00733,2024-01-17,Customer 084,South,Charlotte,Monitor 24 inch,Technology,Computers,5,0.1,990.0,192.34
+ORD-00734,2025-06-07,Customer 187,South,Charlotte,Standing Desk,Furniture,Tables,3,0.0,1350.0,155.72
+ORD-00735,2025-02-04,Customer 160,East,Philadelphia,Desk Lamp,Furniture,Furnishings,1,0.1,54.0,12.41
+ORD-00736,2025-12-05,Customer 190,South,Charlotte,Pen Set,Office Supplies,Art Supplies,1,0.05,11.4,2.26
+ORD-00737,2024-01-22,Customer 104,East,New York,Monitor 24 inch,Technology,Computers,7,0.2,1232.0,191.82
+ORD-00738,2025-04-18,Customer 067,South,Charlotte,Office Chair,Furniture,Chairs,1,0.0,250.0,42.66
+ORD-00739,2024-04-29,Customer 047,Central,Denver,Pen Set,Office Supplies,Art Supplies,1,0.2,9.6,0.52
+ORD-00740,2024-07-28,Customer 180,Central,Dallas,Desk Lamp,Furniture,Furnishings,3,0.1,162.0,20.3
+ORD-00741,2024-11-01,Customer 113,West,Los Angeles,Pen Set,Office Supplies,Art Supplies,10,0.2,96.0,15.94
+ORD-00742,2024-09-26,Customer 055,South,Houston,Monitor 24 inch,Technology,Computers,4,0.15,748.0,39.79
+ORD-00743,2025-12-04,Customer 116,East,New York,Wireless Mouse,Technology,Accessories,4,0.15,119.0,15.11
+ORD-00744,2025-11-17,Customer 093,West,Seattle,Monitor 24 inch,Technology,Computers,2,0.05,418.0,39.41
+ORD-00745,2024-10-11,Customer 024,West,San Francisco,Monitor 24 inch,Technology,Computers,1,0.0,220.0,11.55
+ORD-00746,2025-12-16,Customer 196,Central,Denver,Standing Desk,Furniture,Tables,3,0.0,1350.0,327.87
+ORD-00747,2025-11-06,Customer 083,East,Philadelphia,Headphones,Technology,Accessories,4,0.2,384.0,76.1
+ORD-00748,2024-08-14,Customer 097,Central,Detroit,Office Chair,Furniture,Chairs,3,0.2,600.0,120.85
+ORD-00749,2025-01-15,Customer 128,South,Charlotte,File Cabinet,Furniture,Storage,8,0.1,1296.0,231.93
+ORD-00750,2025-04-04,Customer 015,West,Seattle,Notebook Pack,Office Supplies,Paper,10,0.0,150.0,27.64
+ORD-00751,2024-01-07,Customer 075,Central,Detroit,Laptop Pro 15,Technology,Computers,1,0.05,1140.0,172.06
+ORD-00752,2024-01-29,Customer 077,West,Seattle,Headphones,Technology,Accessories,2,0.1,216.0,53.72
+ORD-00753,2024-02-02,Customer 019,South,Nashville,Laptop Pro 15,Technology,Computers,7,0.1,7560.0,385.7
+ORD-00754,2025-10-07,Customer 194,South,Atlanta,Standing Desk,Furniture,Tables,4,0.15,1530.0,135.89
+ORD-00755,2024-03-19,Customer 061,East,Boston,Office Chair,Furniture,Chairs,8,0.3,1400.0,8.0
+ORD-00756,2025-04-03,Customer 070,Central,Denver,Monitor 24 inch,Technology,Computers,3,0.0,660.0,115.45
+ORD-00757,2025-07-23,Customer 019,East,Boston,Mechanical Keyboard,Technology,Accessories,6,0.1,486.0,83.39
+ORD-00758,2025-06-21,Customer 165,East,New York,Notebook Pack,Office Supplies,Paper,9,0.1,121.5,13.5
+ORD-00759,2025-04-26,Customer 153,South,Atlanta,Wireless Mouse,Technology,Accessories,1,0.05,33.25,7.01
+ORD-00760,2025-03-05,Customer 018,East,Boston,Mechanical Keyboard,Technology,Accessories,1,0.0,90.0,21.23
+ORD-00761,2024-10-11,Customer 077,East,New York,Standing Desk,Furniture,Tables,8,0.0,3600.0,615.34
+ORD-00762,2025-05-30,Customer 031,East,Philadelphia,Headphones,Technology,Accessories,3,0.2,288.0,34.25
+ORD-00763,2024-04-08,Customer 164,South,Atlanta,Wireless Mouse,Technology,Accessories,5,0.1,157.5,42.96
+ORD-00764,2025-01-31,Customer 153,East,Boston,Pen Set,Office Supplies,Art Supplies,1,0.1,10.8,1.34
+ORD-00765,2025-05-03,Customer 164,West,Phoenix,Desk Lamp,Furniture,Furnishings,5,0.2,240.0,54.92
+ORD-00766,2024-02-08,Customer 089,Central,Dallas,Wireless Mouse,Technology,Accessories,6,0.15,178.5,35.93
+ORD-00767,2024-09-27,Customer 014,South,Atlanta,File Cabinet,Furniture,Storage,8,0.0,1440.0,132.99
+ORD-00768,2024-06-05,Customer 144,West,San Francisco,Standing Desk,Furniture,Tables,3,0.1,1215.0,297.55
+ORD-00769,2024-03-15,Customer 008,West,Los Angeles,Printer,Technology,Machines,3,0.1,810.0,129.75
+ORD-00770,2024-05-09,Customer 066,West,Los Angeles,Desk Lamp,Furniture,Furnishings,10,0.15,510.0,110.49
+ORD-00771,2025-11-17,Customer 150,East,Boston,Laptop Pro 15,Technology,Computers,9,0.15,9180.0,1100.91
+ORD-00772,2024-03-24,Customer 133,East,New York,Notebook Pack,Office Supplies,Paper,4,0.15,51.0,2.71
+ORD-00773,2024-01-22,Customer 078,Central,Detroit,Laptop Pro 15,Technology,Computers,4,0.05,4560.0,527.21
+ORD-00774,2025-04-03,Customer 113,Central,Denver,Wireless Mouse,Technology,Accessories,7,0.2,196.0,39.91
+ORD-00775,2025-06-22,Customer 012,Central,Dallas,Laptop Pro 15,Technology,Computers,2,0.0,2400.0,271.2
+ORD-00776,2025-12-07,Customer 040,East,New York,File Cabinet,Furniture,Storage,8,0.0,1440.0,264.05
+ORD-00777,2025-01-16,Customer 192,South,Nashville,Standing Desk,Furniture,Tables,6,0.05,2565.0,616.2
+ORD-00778,2025-03-15,Customer 074,East,Boston,Pen Set,Office Supplies,Art Supplies,3,0.0,36.0,2.96
+ORD-00779,2025-08-26,Customer 043,South,Nashville,Headphones,Technology,Accessories,9,0.0,1080.0,106.75
+ORD-00780,2024-01-21,Customer 037,Central,Chicago,Notebook Pack,Office Supplies,Paper,5,0.2,60.0,2.04
+ORD-00781,2024-10-29,Customer 105,West,San Francisco,File Cabinet,Furniture,Storage,8,0.2,1152.0,70.68
+ORD-00782,2024-03-24,Customer 200,Central,Dallas,File Cabinet,Furniture,Storage,7,0.05,1197.0,269.27
+ORD-00783,2025-10-20,Customer 198,East,New York,Laptop Pro 15,Technology,Computers,8,0.05,9120.0,1454.71
+ORD-00784,2025-03-28,Customer 046,Central,Detroit,Laptop Pro 15,Technology,Computers,7,0.05,7980.0,621.02
+ORD-00785,2025-01-21,Customer 012,West,Seattle,Wireless Mouse,Technology,Accessories,3,0.05,99.75,17.48
+ORD-00786,2025-05-21,Customer 036,West,Seattle,Headphones,Technology,Accessories,2,0.0,240.0,20.3
+ORD-00787,2024-09-13,Customer 169,South,Houston,Mechanical Keyboard,Technology,Accessories,7,0.2,504.0,87.16
+ORD-00788,2025-07-23,Customer 031,West,Phoenix,Laptop Pro 15,Technology,Computers,3,0.0,3600.0,708.63
+ORD-00789,2025-06-10,Customer 130,South,Nashville,Standing Desk,Furniture,Tables,3,0.1,1215.0,254.22
+ORD-00790,2024-06-10,Customer 198,West,Seattle,Printer,Technology,Machines,2,0.0,600.0,164.21
+ORD-00791,2024-06-11,Customer 109,Central,Denver,Notebook Pack,Office Supplies,Paper,4,0.2,48.0,10.07
+ORD-00792,2025-06-07,Customer 057,Central,Denver,Monitor 24 inch,Technology,Computers,8,0.15,1496.0,368.64
+ORD-00793,2024-09-27,Customer 082,East,Boston,Laptop Pro 15,Technology,Computers,1,0.2,960.0,97.19
+ORD-00794,2025-05-06,Customer 084,East,Miami,Standing Desk,Furniture,Tables,1,0.15,382.5,49.75
+ORD-00795,2024-07-26,Customer 094,West,San Francisco,Standing Desk,Furniture,Tables,5,0.05,2137.5,160.4
+ORD-00796,2025-06-22,Customer 120,West,San Francisco,Notebook Pack,Office Supplies,Paper,5,0.0,75.0,12.03
+ORD-00797,2025-08-06,Customer 061,East,Miami,Mechanical Keyboard,Technology,Accessories,1,0.15,76.5,17.59
+ORD-00798,2024-02-29,Customer 140,Central,Denver,Standing Desk,Furniture,Tables,6,0.05,2565.0,587.93
+ORD-00799,2025-03-05,Customer 126,South,Houston,Printer,Technology,Machines,1,0.1,270.0,28.68
+ORD-00800,2025-10-18,Customer 024,South,Atlanta,Standing Desk,Furniture,Tables,5,0.0,2250.0,579.73
+ORD-00801,2025-08-27,Customer 024,Central,Detroit,Standing Desk,Furniture,Tables,9,0.0,4050.0,732.2
+ORD-00802,2024-11-04,Customer 080,Central,Dallas,Standing Desk,Furniture,Tables,5,0.1,2025.0,168.81
+ORD-00803,2025-06-03,Customer 179,Central,Denver,Pen Set,Office Supplies,Art Supplies,6,0.1,64.8,2.04
+ORD-00804,2025-08-13,Customer 186,West,Los Angeles,Pen Set,Office Supplies,Art Supplies,8,0.15,81.6,10.12
+ORD-00805,2024-01-27,Customer 171,South,Atlanta,Mechanical Keyboard,Technology,Accessories,1,0.0,90.0,9.18
+ORD-00806,2025-11-16,Customer 142,Central,Dallas,Laptop Pro 15,Technology,Computers,2,0.1,2160.0,295.33
+ORD-00807,2025-07-15,Customer 032,Central,Detroit,Standing Desk,Furniture,Tables,9,0.0,4050.0,690.82
+ORD-00808,2024-07-17,Customer 056,West,Los Angeles,Headphones,Technology,Accessories,3,0.0,360.0,72.9
+ORD-00809,2025-01-21,Customer 158,East,New York,Laptop Pro 15,Technology,Computers,6,0.1,6480.0,298.84
+ORD-00810,2024-12-14,Customer 137,East,Philadelphia,Mechanical Keyboard,Technology,Accessories,5,0.0,450.0,68.22
+ORD-00811,2025-11-23,Customer 073,South,Atlanta,Office Chair,Furniture,Chairs,2,0.0,500.0,58.4
+ORD-00812,2025-06-19,Customer 168,East,Miami,Laptop Pro 15,Technology,Computers,7,0.05,7980.0,986.18
+ORD-00813,2025-01-12,Customer 150,East,Miami,Laptop Pro 15,Technology,Computers,4,0.05,4560.0,446.6
+ORD-00814,2025-07-11,Customer 134,South,Charlotte,Desk Lamp,Furniture,Furnishings,1,0.0,60.0,4.34
+ORD-00815,2025-06-10,Customer 197,West,Seattle,Wireless Mouse,Technology,Accessories,4,0.0,140.0,27.7
+ORD-00816,2024-06-01,Customer 165,East,Philadelphia,Monitor 24 inch,Technology,Computers,6,0.0,1320.0,77.6
+ORD-00817,2024-07-24,Customer 062,West,San Francisco,Desk Lamp,Furniture,Furnishings,7,0.0,420.0,22.82
+ORD-00818,2025-03-30,Customer 030,Central,Dallas,Printer,Technology,Machines,7,0.1,1890.0,299.42
+ORD-00819,2024-09-29,Customer 152,South,Charlotte,Pen Set,Office Supplies,Art Supplies,7,0.05,79.8,6.02
+ORD-00820,2024-08-23,Customer 089,East,New York,Pen Set,Office Supplies,Art Supplies,3,0.05,34.2,2.68
+ORD-00821,2025-06-04,Customer 194,South,Nashville,Wireless Mouse,Technology,Accessories,6,0.05,199.5,14.2
+ORD-00822,2025-11-08,Customer 028,East,New York,Notebook Pack,Office Supplies,Paper,8,0.15,102.0,16.61
+ORD-00823,2025-12-26,Customer 065,South,Houston,Notebook Pack,Office Supplies,Paper,4,0.2,48.0,10.99
+ORD-00824,2025-05-15,Customer 015,Central,Denver,Mechanical Keyboard,Technology,Accessories,8,0.15,612.0,157.74
+ORD-00825,2024-04-26,Customer 150,South,Houston,File Cabinet,Furniture,Storage,2,0.15,306.0,43.62
+ORD-00826,2025-01-20,Customer 151,West,Phoenix,Wireless Mouse,Technology,Accessories,10,0.1,315.0,87.05
+ORD-00827,2024-12-09,Customer 119,South,Houston,Monitor 24 inch,Technology,Computers,9,0.15,1683.0,414.6
+ORD-00828,2025-08-06,Customer 049,Central,Chicago,Laptop Pro 15,Technology,Computers,9,0.1,9720.0,1696.15
+ORD-00829,2025-01-29,Customer 031,East,New York,Notebook Pack,Office Supplies,Paper,8,0.0,120.0,35.18
+ORD-00830,2024-03-04,Customer 014,South,Houston,Monitor 24 inch,Technology,Computers,10,0.0,2200.0,396.06
+ORD-00831,2025-12-17,Customer 154,East,Miami,Standing Desk,Furniture,Tables,10,0.05,4275.0,472.04
+ORD-00832,2025-12-21,Customer 190,South,Nashville,File Cabinet,Furniture,Storage,1,0.2,144.0,1.77
+ORD-00833,2024-03-12,Customer 104,West,Seattle,Headphones,Technology,Accessories,2,0.1,216.0,17.03
+ORD-00834,2024-09-30,Customer 082,Central,Denver,Laptop Pro 15,Technology,Computers,6,0.15,6120.0,1082.32
+ORD-00835,2024-11-15,Customer 039,East,New York,Printer,Technology,Machines,10,0.05,2850.0,500.44
+ORD-00836,2024-12-03,Customer 061,West,Phoenix,Standing Desk,Furniture,Tables,5,0.1,2025.0,244.11
+ORD-00837,2024-12-31,Customer 124,West,San Francisco,Standing Desk,Furniture,Tables,9,0.0,4050.0,1075.15
+ORD-00838,2025-05-09,Customer 061,West,Seattle,Wireless Mouse,Technology,Accessories,5,0.0,175.0,23.32
+ORD-00839,2025-08-29,Customer 001,East,New York,File Cabinet,Furniture,Storage,2,0.2,288.0,54.46
+ORD-00840,2024-06-14,Customer 023,East,Miami,Mechanical Keyboard,Technology,Accessories,10,0.1,810.0,93.77
+ORD-00841,2025-06-27,Customer 098,Central,Chicago,Printer,Technology,Machines,4,0.05,1140.0,66.0
+ORD-00842,2024-01-11,Customer 099,East,Boston,Notebook Pack,Office Supplies,Paper,9,0.2,108.0,13.44
+ORD-00843,2024-10-27,Customer 010,East,New York,Monitor 24 inch,Technology,Computers,1,0.0,220.0,56.33
+ORD-00844,2025-12-29,Customer 197,Central,Dallas,Wireless Mouse,Technology,Accessories,1,0.3,24.5,1.0
+ORD-00845,2024-04-11,Customer 020,West,Seattle,Notebook Pack,Office Supplies,Paper,7,0.05,99.75,23.99
+ORD-00846,2025-02-28,Customer 132,South,Atlanta,Wireless Mouse,Technology,Accessories,3,0.05,99.75,16.68
+ORD-00847,2025-01-26,Customer 009,South,Charlotte,Wireless Mouse,Technology,Accessories,10,0.05,332.5,78.92
+ORD-00848,2024-08-01,Customer 043,Central,Dallas,Wireless Mouse,Technology,Accessories,2,0.0,70.0,16.98
+ORD-00849,2025-11-21,Customer 130,Central,Dallas,File Cabinet,Furniture,Storage,9,0.0,1620.0,105.27
+ORD-00850,2024-03-28,Customer 001,South,Nashville,Mechanical Keyboard,Technology,Accessories,3,0.1,243.0,28.66
+ORD-00851,2025-07-06,Customer 015,West,Los Angeles,Wireless Mouse,Technology,Accessories,2,0.2,56.0,6.27
+ORD-00852,2025-02-04,Customer 069,West,San Francisco,Office Chair,Furniture,Chairs,8,0.15,1700.0,102.65
+ORD-00853,2025-08-10,Customer 139,West,Seattle,Headphones,Technology,Accessories,10,0.0,1200.0,107.82
+ORD-00854,2024-02-15,Customer 082,Central,Chicago,Notebook Pack,Office Supplies,Paper,6,0.1,81.0,6.38
+ORD-00855,2025-11-02,Customer 158,West,San Francisco,Laptop Pro 15,Technology,Computers,6,0.0,7200.0,1997.0
+ORD-00856,2025-04-07,Customer 068,Central,Dallas,Desk Lamp,Furniture,Furnishings,10,0.0,600.0,106.13
+ORD-00857,2025-08-14,Customer 090,South,Nashville,Monitor 24 inch,Technology,Computers,7,0.15,1309.0,168.21
+ORD-00858,2024-11-05,Customer 179,South,Charlotte,Printer,Technology,Machines,7,0.1,1890.0,69.32
+ORD-00859,2024-03-26,Customer 158,East,Philadelphia,Pen Set,Office Supplies,Art Supplies,6,0.0,72.0,21.46
+ORD-00860,2024-04-01,Customer 154,West,Seattle,Mechanical Keyboard,Technology,Accessories,4,0.0,360.0,38.35
+ORD-00861,2025-10-21,Customer 026,South,Charlotte,Laptop Pro 15,Technology,Computers,9,0.3,7560.0,479.56
+ORD-00862,2025-11-03,Customer 013,Central,Denver,Standing Desk,Furniture,Tables,6,0.0,2700.0,347.59
+ORD-00863,2025-12-14,Customer 156,West,Los Angeles,Office Chair,Furniture,Chairs,4,0.1,900.0,85.78
+ORD-00864,2024-08-29,Customer 085,West,Seattle,Pen Set,Office Supplies,Art Supplies,3,0.1,32.4,3.75
+ORD-00865,2024-01-02,Customer 041,South,Charlotte,Desk Lamp,Furniture,Furnishings,4,0.0,240.0,40.7
+ORD-00866,2024-08-12,Customer 168,Central,Dallas,Laptop Pro 15,Technology,Computers,3,0.0,3600.0,813.76
+ORD-00867,2025-08-11,Customer 074,South,Atlanta,Pen Set,Office Supplies,Art Supplies,2,0.05,22.8,2.73
+ORD-00868,2024-04-25,Customer 175,South,Houston,Laptop Pro 15,Technology,Computers,5,0.15,5100.0,1326.89
+ORD-00869,2025-10-27,Customer 145,Central,Chicago,Monitor 24 inch,Technology,Computers,2,0.1,396.0,25.58
+ORD-00870,2024-04-12,Customer 169,East,New York,Office Chair,Furniture,Chairs,6,0.1,1350.0,326.62
+ORD-00871,2024-07-12,Customer 014,East,Philadelphia,Desk Lamp,Furniture,Furnishings,3,0.3,126.0,9.54
+ORD-00872,2024-06-14,Customer 104,East,Boston,Standing Desk,Furniture,Tables,6,0.15,2295.0,54.88
+ORD-00873,2024-03-30,Customer 025,East,Boston,Wireless Mouse,Technology,Accessories,10,0.1,315.0,29.12
+ORD-00874,2025-11-16,Customer 136,Central,Detroit,Notebook Pack,Office Supplies,Paper,9,0.1,121.5,23.6
+ORD-00875,2024-05-01,Customer 086,Central,Denver,Standing Desk,Furniture,Tables,1,0.1,405.0,31.47
+ORD-00876,2024-05-22,Customer 009,South,Charlotte,Wireless Mouse,Technology,Accessories,6,0.15,178.5,25.02
+ORD-00877,2024-04-15,Customer 139,East,New York,File Cabinet,Furniture,Storage,9,0.1,1458.0,372.58
+ORD-00878,2025-03-03,Customer 180,Central,Dallas,File Cabinet,Furniture,Storage,4,0.1,648.0,72.62
+ORD-00879,2024-10-31,Customer 102,Central,Detroit,File Cabinet,Furniture,Storage,2,0.0,360.0,55.08
+ORD-00880,2024-11-12,Customer 091,Central,Detroit,Mechanical Keyboard,Technology,Accessories,4,0.1,324.0,25.41
+ORD-00881,2025-09-26,Customer 139,Central,Detroit,Headphones,Technology,Accessories,1,0.05,114.0,5.68
+ORD-00882,2024-01-09,Customer 073,West,Phoenix,Printer,Technology,Machines,3,0.0,900.0,202.07
+ORD-00883,2024-03-13,Customer 106,East,Boston,Printer,Technology,Machines,10,0.0,3000.0,220.14
+ORD-00884,2024-12-24,Customer 088,West,Seattle,File Cabinet,Furniture,Storage,9,0.1,1458.0,386.41
+ORD-00885,2024-08-10,Customer 028,East,Boston,Notebook Pack,Office Supplies,Paper,10,0.1,135.0,29.58
+ORD-00886,2025-02-19,Customer 058,East,Boston,Desk Lamp,Furniture,Furnishings,5,0.05,285.0,53.16
+ORD-00887,2025-07-06,Customer 084,Central,Detroit,Office Chair,Furniture,Chairs,6,0.1,1350.0,68.63
+ORD-00888,2025-01-04,Customer 158,South,Nashville,Desk Lamp,Furniture,Furnishings,3,0.1,162.0,9.55
+ORD-00889,2025-12-16,Customer 112,Central,Denver,Office Chair,Furniture,Chairs,5,0.0,1250.0,309.55
+ORD-00890,2024-09-20,Customer 008,Central,Denver,Desk Lamp,Furniture,Furnishings,8,0.15,408.0,16.61
+ORD-00891,2025-11-20,Customer 016,East,Miami,Headphones,Technology,Accessories,6,0.15,612.0,110.04
+ORD-00892,2024-11-13,Customer 063,Central,Chicago,Mechanical Keyboard,Technology,Accessories,4,0.15,306.0,33.56
+ORD-00893,2024-03-24,Customer 033,West,San Francisco,Mechanical Keyboard,Technology,Accessories,2,0.1,162.0,41.94
+ORD-00894,2024-11-13,Customer 092,West,San Francisco,File Cabinet,Furniture,Storage,9,0.1,1458.0,73.71
+ORD-00895,2024-04-20,Customer 045,East,New York,Wireless Mouse,Technology,Accessories,1,0.0,35.0,7.53
+ORD-00896,2024-09-07,Customer 046,East,Miami,Pen Set,Office Supplies,Art Supplies,1,0.05,11.4,2.07
+ORD-00897,2025-01-17,Customer 172,West,Los Angeles,Mechanical Keyboard,Technology,Accessories,4,0.0,360.0,57.24
+ORD-00898,2024-01-07,Customer 052,West,Los Angeles,Mechanical Keyboard,Technology,Accessories,7,0.3,441.0,92.57
+ORD-00899,2025-04-03,Customer 150,West,San Francisco,Standing Desk,Furniture,Tables,1,0.0,450.0,82.87
+ORD-00900,2024-03-24,Customer 073,South,Houston,Standing Desk,Furniture,Tables,9,0.0,4050.0,1055.57
+ORD-00901,2024-07-26,Customer 061,East,Philadelphia,Wireless Mouse,Technology,Accessories,4,0.2,112.0,15.66
+ORD-00902,2025-01-24,Customer 116,East,Miami,Monitor 24 inch,Technology,Computers,3,0.2,528.0,112.52
+ORD-00903,2024-11-09,Customer 102,West,Seattle,Pen Set,Office Supplies,Art Supplies,1,0.15,10.2,0.42
+ORD-00904,2024-01-22,Customer 105,Central,Denver,Notebook Pack,Office Supplies,Paper,10,0.0,150.0,24.59
+ORD-00905,2025-02-13,Customer 111,East,Philadelphia,Standing Desk,Furniture,Tables,4,0.0,1800.0,196.35
+ORD-00906,2025-05-29,Customer 113,West,Seattle,Notebook Pack,Office Supplies,Paper,9,0.05,128.25,16.49
+ORD-00907,2024-05-06,Customer 093,East,Miami,Laptop Pro 15,Technology,Computers,10,0.0,12000.0,1638.33
+ORD-00908,2025-11-30,Customer 076,West,Seattle,Standing Desk,Furniture,Tables,6,0.0,2700.0,591.23
+ORD-00909,2024-01-14,Customer 122,West,Los Angeles,Headphones,Technology,Accessories,6,0.1,648.0,43.11
+ORD-00910,2024-01-12,Customer 023,West,Seattle,Monitor 24 inch,Technology,Computers,1,0.2,176.0,5.89
+ORD-00911,2024-03-27,Customer 156,West,Los Angeles,Pen Set,Office Supplies,Art Supplies,10,0.05,114.0,5.95
+ORD-00912,2025-06-07,Customer 038,West,Los Angeles,Wireless Mouse,Technology,Accessories,2,0.15,59.5,12.4
+ORD-00913,2025-06-20,Customer 137,East,Philadelphia,Laptop Pro 15,Technology,Computers,6,0.15,6120.0,1193.68
+ORD-00914,2024-10-27,Customer 171,South,Charlotte,Pen Set,Office Supplies,Art Supplies,2,0.05,22.8,5.03
+ORD-00915,2024-08-30,Customer 164,Central,Detroit,File Cabinet,Furniture,Storage,3,0.15,459.0,3.22
+ORD-00916,2024-05-01,Customer 148,East,Miami,Headphones,Technology,Accessories,4,0.0,480.0,100.34
+ORD-00917,2024-05-26,Customer 140,East,Philadelphia,Pen Set,Office Supplies,Art Supplies,5,0.0,60.0,16.75
+ORD-00918,2025-07-20,Customer 063,South,Nashville,Headphones,Technology,Accessories,9,0.15,918.0,157.44
+ORD-00919,2024-12-21,Customer 011,East,New York,Headphones,Technology,Accessories,4,0.0,480.0,101.53
+ORD-00920,2025-11-15,Customer 089,West,San Francisco,Notebook Pack,Office Supplies,Paper,9,0.3,94.5,12.59
+ORD-00921,2025-09-22,Customer 001,Central,Dallas,Desk Lamp,Furniture,Furnishings,10,0.0,600.0,50.32
+ORD-00922,2024-11-04,Customer 133,West,Los Angeles,File Cabinet,Furniture,Storage,3,0.1,486.0,50.53
+ORD-00923,2025-11-25,Customer 118,East,New York,Laptop Pro 15,Technology,Computers,8,0.1,8640.0,1155.1
+ORD-00924,2024-10-14,Customer 014,East,Boston,Pen Set,Office Supplies,Art Supplies,1,0.0,12.0,2.27
+ORD-00925,2024-11-02,Customer 144,South,Atlanta,Office Chair,Furniture,Chairs,9,0.0,2250.0,121.04
+ORD-00926,2025-08-16,Customer 014,East,Miami,Laptop Pro 15,Technology,Computers,9,0.1,9720.0,1819.56
+ORD-00927,2025-12-23,Customer 083,Central,Denver,Desk Lamp,Furniture,Furnishings,10,0.2,480.0,55.16
+ORD-00928,2025-10-23,Customer 099,South,Houston,Laptop Pro 15,Technology,Computers,2,0.2,1920.0,306.75
+ORD-00929,2025-07-02,Customer 068,West,Seattle,Mechanical Keyboard,Technology,Accessories,4,0.1,324.0,89.98
+ORD-00930,2024-12-17,Customer 065,West,Los Angeles,Office Chair,Furniture,Chairs,8,0.15,1700.0,25.54
+ORD-00931,2024-11-07,Customer 113,East,New York,Desk Lamp,Furniture,Furnishings,7,0.15,357.0,63.34
+ORD-00932,2024-02-28,Customer 160,East,Miami,Notebook Pack,Office Supplies,Paper,1,0.15,12.75,1.52
+ORD-00933,2025-10-04,Customer 124,East,Boston,Pen Set,Office Supplies,Art Supplies,5,0.1,54.0,1.81
+ORD-00934,2025-12-14,Customer 187,South,Charlotte,Monitor 24 inch,Technology,Computers,7,0.1,1386.0,152.18
+ORD-00935,2024-02-04,Customer 188,Central,Denver,Printer,Technology,Machines,4,0.2,960.0,108.19
+ORD-00936,2025-03-20,Customer 017,Central,Chicago,Desk Lamp,Furniture,Furnishings,1,0.05,57.0,2.96
+ORD-00937,2024-04-02,Customer 175,East,New York,Wireless Mouse,Technology,Accessories,9,0.2,252.0,11.26
+ORD-00938,2024-07-25,Customer 053,South,Nashville,Pen Set,Office Supplies,Art Supplies,5,0.1,54.0,14.29
+ORD-00939,2024-12-18,Customer 020,South,Houston,File Cabinet,Furniture,Storage,2,0.0,360.0,46.15
+ORD-00940,2024-11-27,Customer 010,South,Atlanta,Desk Lamp,Furniture,Furnishings,8,0.0,480.0,87.37
+ORD-00941,2025-12-25,Customer 158,West,Phoenix,Mechanical Keyboard,Technology,Accessories,2,0.05,171.0,16.54
+ORD-00942,2024-06-07,Customer 052,Central,Denver,Printer,Technology,Machines,3,0.1,810.0,185.61
+ORD-00943,2024-01-24,Customer 137,West,Seattle,Mechanical Keyboard,Technology,Accessories,10,0.2,720.0,-1.69
+ORD-00944,2025-02-07,Customer 191,West,Seattle,Printer,Technology,Machines,1,0.0,300.0,72.97
+ORD-00945,2025-05-30,Customer 152,West,San Francisco,File Cabinet,Furniture,Storage,2,0.2,288.0,49.5
+ORD-00946,2024-12-29,Customer 016,Central,Chicago,Monitor 24 inch,Technology,Computers,7,0.2,1232.0,28.97
+ORD-00947,2025-01-16,Customer 107,Central,Dallas,Wireless Mouse,Technology,Accessories,10,0.0,350.0,83.33
+ORD-00948,2025-06-15,Customer 070,West,Phoenix,Pen Set,Office Supplies,Art Supplies,2,0.2,19.2,2.37
+ORD-00949,2024-05-31,Customer 057,East,Boston,Notebook Pack,Office Supplies,Paper,6,0.3,63.0,-0.28
+ORD-00950,2025-07-15,Customer 013,East,New York,Mechanical Keyboard,Technology,Accessories,3,0.15,229.5,46.81
+ORD-00951,2025-11-19,Customer 064,East,New York,Mechanical Keyboard,Technology,Accessories,4,0.15,306.0,53.91
+ORD-00952,2025-08-30,Customer 163,West,Los Angeles,Headphones,Technology,Accessories,8,0.3,672.0,73.71
+ORD-00953,2025-09-08,Customer 109,East,Boston,Printer,Technology,Machines,3,0.1,810.0,41.82
+ORD-00954,2025-02-23,Customer 156,Central,Denver,Standing Desk,Furniture,Tables,10,0.05,4275.0,1173.33
+ORD-00955,2024-09-06,Customer 079,West,Phoenix,Monitor 24 inch,Technology,Computers,6,0.2,1056.0,221.52
+ORD-00956,2024-04-26,Customer 134,West,Seattle,Pen Set,Office Supplies,Art Supplies,1,0.1,10.8,1.12
+ORD-00957,2025-05-26,Customer 166,East,Boston,Printer,Technology,Machines,7,0.1,1890.0,240.04
+ORD-00958,2025-07-31,Customer 179,South,Charlotte,Headphones,Technology,Accessories,8,0.05,912.0,202.58
+ORD-00959,2024-11-30,Customer 187,Central,Detroit,Laptop Pro 15,Technology,Computers,8,0.15,8160.0,1140.14
+ORD-00960,2025-02-21,Customer 013,Central,Detroit,Printer,Technology,Machines,3,0.0,900.0,229.02
+ORD-00961,2024-10-21,Customer 122,East,New York,Notebook Pack,Office Supplies,Paper,10,0.2,120.0,3.65
+ORD-00962,2025-01-05,Customer 120,Central,Detroit,Pen Set,Office Supplies,Art Supplies,1,0.05,11.4,1.76
+ORD-00963,2024-07-04,Customer 017,West,Los Angeles,Monitor 24 inch,Technology,Computers,9,0.0,1980.0,584.82
+ORD-00964,2024-09-02,Customer 093,Central,Denver,Headphones,Technology,Accessories,6,0.1,648.0,96.83
+ORD-00965,2025-09-28,Customer 111,South,Charlotte,Laptop Pro 15,Technology,Computers,9,0.0,10800.0,1014.62
+ORD-00966,2024-09-24,Customer 026,Central,Dallas,Office Chair,Furniture,Chairs,7,0.15,1487.5,385.85
+ORD-00967,2025-10-04,Customer 182,South,Houston,Headphones,Technology,Accessories,1,0.2,96.0,17.17
+ORD-00968,2024-08-24,Customer 196,Central,Denver,Office Chair,Furniture,Chairs,1,0.2,200.0,4.89
+ORD-00969,2025-06-13,Customer 038,West,Phoenix,Pen Set,Office Supplies,Art Supplies,6,0.0,72.0,20.65
+ORD-00970,2025-07-05,Customer 103,South,Houston,Mechanical Keyboard,Technology,Accessories,5,0.0,450.0,80.82
+ORD-00971,2024-01-21,Customer 083,West,Los Angeles,Headphones,Technology,Accessories,9,0.2,864.0,54.65
+ORD-00972,2025-06-03,Customer 031,East,Philadelphia,Wireless Mouse,Technology,Accessories,2,0.2,56.0,4.92
+ORD-00973,2024-04-09,Customer 023,West,San Francisco,Office Chair,Furniture,Chairs,8,0.1,1800.0,169.33
+ORD-00974,2025-04-22,Customer 169,West,San Francisco,Notebook Pack,Office Supplies,Paper,5,0.1,67.5,12.07
+ORD-00975,2025-08-21,Customer 017,East,New York,Wireless Mouse,Technology,Accessories,2,0.05,66.5,17.82
+ORD-00976,2024-10-24,Customer 079,East,New York,Desk Lamp,Furniture,Furnishings,10,0.2,480.0,40.61
+ORD-00977,2025-06-09,Customer 090,East,New York,Desk Lamp,Furniture,Furnishings,6,0.1,324.0,77.59
+ORD-00978,2024-11-29,Customer 004,Central,Chicago,Laptop Pro 15,Technology,Computers,10,0.05,11400.0,2087.11
+ORD-00979,2024-01-02,Customer 161,West,Seattle,Monitor 24 inch,Technology,Computers,8,0.05,1672.0,259.2
+ORD-00980,2025-01-09,Customer 187,West,Los Angeles,Mechanical Keyboard,Technology,Accessories,4,0.2,288.0,26.2
+ORD-00981,2024-10-19,Customer 118,Central,Denver,Pen Set,Office Supplies,Art Supplies,2,0.0,24.0,6.41
+ORD-00982,2025-07-06,Customer 002,East,Philadelphia,Headphones,Technology,Accessories,5,0.05,570.0,135.97
+ORD-00983,2024-11-13,Customer 100,Central,Denver,Standing Desk,Furniture,Tables,2,0.1,810.0,134.36
+ORD-00984,2025-05-16,Customer 091,Central,Dallas,Notebook Pack,Office Supplies,Paper,2,0.0,30.0,5.1
+ORD-00985,2025-01-15,Customer 120,South,Atlanta,Office Chair,Furniture,Chairs,6,0.0,1500.0,195.92
+ORD-00986,2025-09-14,Customer 050,Central,Denver,Pen Set,Office Supplies,Art Supplies,10,0.2,96.0,22.17
+ORD-00987,2024-01-14,Customer 062,East,Philadelphia,Wireless Mouse,Technology,Accessories,9,0.2,252.0,11.19
+ORD-00988,2025-05-18,Customer 021,Central,Dallas,File Cabinet,Furniture,Storage,4,0.2,576.0,73.9
+ORD-00989,2024-08-18,Customer 129,West,San Francisco,Desk Lamp,Furniture,Furnishings,6,0.2,288.0,56.87
+ORD-00990,2024-03-24,Customer 031,East,Miami,File Cabinet,Furniture,Storage,7,0.1,1134.0,62.4
+ORD-00991,2024-05-09,Customer 128,Central,Dallas,Notebook Pack,Office Supplies,Paper,6,0.2,72.0,7.4
+ORD-00992,2024-05-24,Customer 032,East,Miami,Standing Desk,Furniture,Tables,8,0.05,3420.0,701.45
+ORD-00993,2024-01-28,Customer 081,Central,Detroit,Headphones,Technology,Accessories,4,0.15,408.0,43.58
+ORD-00994,2024-03-06,Customer 065,South,Atlanta,Laptop Pro 15,Technology,Computers,1,0.3,840.0,108.13
+ORD-00995,2024-06-11,Customer 059,South,Houston,Standing Desk,Furniture,Tables,7,0.0,3150.0,851.29
+ORD-00996,2024-08-16,Customer 158,South,Atlanta,Notebook Pack,Office Supplies,Paper,3,0.05,42.75,10.58
+ORD-00997,2024-09-17,Customer 175,East,New York,Standing Desk,Furniture,Tables,6,0.1,2430.0,413.54
+ORD-00998,2025-03-24,Customer 134,East,Miami,Notebook Pack,Office Supplies,Paper,2,0.0,30.0,2.3
+ORD-00999,2025-02-27,Customer 131,Central,Detroit,Notebook Pack,Office Supplies,Paper,9,0.0,135.0,12.1
+ORD-01000,2025-04-04,Customer 178,East,New York,Printer,Technology,Machines,1,0.2,240.0,44.01
