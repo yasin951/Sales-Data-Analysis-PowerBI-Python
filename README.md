@@ -299,8 +299,6 @@ Sales-Data-Analysis-Python/
 │   ├── Regional_Performance.png
 │   └── SubCategory_Performance.png
 │
-├── src/
-├── visualizations/
 ├── README.md
 └── requirements.txt
 ```
