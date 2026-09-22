@@ -1,4 +1,4 @@
-# 📊 Sales Data Analysis — Python & Power BI
+# Sales Data Analysis — Python & Power BI
 
 ## Project Overview
 
@@ -12,7 +12,7 @@ The complete workflow is:
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 The objective of this project is to analyze sales data and understand:
 
@@ -32,7 +32,7 @@ The project is focused on turning raw sales data into meaningful business insigh
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 ### Python
 - Python
@@ -60,7 +60,7 @@ The project is focused on turning raw sales data into meaningful business insigh
 
 ---
 
-## 📁 Dataset
+## Dataset
 
 The project uses a sales dataset containing **1,005 records and 12 columns** before data cleaning.
 
@@ -93,7 +93,7 @@ The missing values were handled and duplicate records were removed before contin
 
 ---
 
-# 🐍 Python Analysis
+# Python Analysis
 
 The first stage of the project was completed using **Jupyter Notebook**.
 
@@ -123,7 +123,7 @@ The Python analysis is the foundation for the Power BI dashboard.
 
 ---
 
-# 📊 Power BI Dashboard
+# Power BI Dashboard
 
 After completing the Python analysis and visualizations, the project was developed further in **Power BI**.
 
@@ -219,7 +219,7 @@ Analyzes:
 
 ---
 
-## 📌 Key Dashboard KPIs
+## Key Dashboard KPIs
 
 The final Power BI dashboard shows:
 
@@ -232,7 +232,7 @@ The final Power BI dashboard shows:
 
 ---
 
-# 🖼️ Dashboard Screenshots
+# Dashboard Screenshots
 
 The `Screenshots` folder contains screenshots of the completed interactive Power BI dashboard.
 
@@ -274,7 +274,7 @@ The `Screenshots` folder contains screenshots of the completed interactive Power
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```text
 Sales-Data-Analysis-Python/
@@ -305,7 +305,7 @@ Sales-Data-Analysis-Python/
 
 ---
 
-# 🚀 How to Use
+# How to Use
 
 ## Python Notebook
 
@@ -343,7 +343,7 @@ The report contains interactive navigation buttons that allow users to move betw
 
 ---
 
-# 💡 Business Insights
+# Business Insights
 
 The completed analysis and dashboard provide a consolidated view of:
 
@@ -362,7 +362,7 @@ The dashboard allows business users to move from a high-level KPI view into deta
 
 ---
 
-# ✅ Project Completion
+# Project Completion
 
 This project is a **completed end-to-end data analytics project**.
 
@@ -389,7 +389,7 @@ The complete workflow has been finished:
 
 ---
 
-## 👤 Project
+## Project
 
 **Sales Data Analysis — Python & Power BI**
 
